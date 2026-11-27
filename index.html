@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087f80">
+  <meta name="description" content="Личный тренажёр турецкой лексики: карточки, написание и интервальное повторение.">
+  <title>Турецкий словарик Русалки с Луны</title>
+  <link rel="icon" href="./moon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./words.js" defer></script>
+  <script src="./scheduler.js" defer></script>
+  <script src="./sentences.js" defer></script>
+  <script src="./listening-data.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./translation.js" defer></script>
+  <script src="./listening.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">☾</span><span>Турецкий словарик<br>Русалки с Луны</span></a>
+    <nav aria-label="Основная навигация"><a href="#home">Мой день</a><a href="#dictionary">Словарь</a><a href="#settings">Мой профиль</a></nav>
+    <span class="local-badge">● Без регистрации</span>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer><span>Маленькие шаги. Большой словарный запас.</span><a href="#about">Как это работает</a><span>Прогресс хранится в этом браузере</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>Для работы тренажёра включите JavaScript. Сервер и регистрация не нужны.</noscript>
+</body>
+</html>

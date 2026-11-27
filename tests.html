@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Проверки тренажёра</title><link rel="stylesheet" href="./style.css"><script src="./words.js"></script><script src="./scheduler.js"></script><script src="./sentences.js"></script><script src="./listening-data.js"></script></head>
+<body><main class="narrow"><h1>Проверки данных и повторений</h1><p>Эта страница не читает и не изменяет ваш прогресс.</p><pre id="results" class="panel" style="white-space:pre-wrap"></pre><a href="./">← В приложение</a></main>
+<script>
+const S = MoonScheduler, tests = [];
+const wordIds = new Map(MOON_WORDS.map(w=>[w.id,w]));
+const wordLemmas = new Set(MOON_WORDS.map(w=>w.tr));
+const sentenceIds = new Map(MOON_SENTENCES.map(s=>[s.id,s]));
+function test(name, fn) { try { if(!fn()) throw Error('Не выполнено'); tests.push('✓ '+name); } catch(e) { tests.push('✗ '+name+': '+e.message); } }
+test('2463 уникальных слова',()=>MOON_WORDS.length===2463&&new Set(MOON_WORDS.map(w=>w.id)).size===2463);
+test('Нет пустых переводов',()=>MOON_WORDS.every(w=>w.tr&&w.ru&&w.pos));
+test('Турецкий регистр I → ı',()=>S.normalize('IŞIK')==='ışık');
+test('Турецкий регистр İ → i',()=>S.normalize(' İSTANBUL ')==='istanbul');
+test('Различаем i/ı, ş/s, ğ/g',()=>S.normalize('i')!==S.normalize('ı')&&S.normalize('ş')!==S.normalize('s')&&S.normalize('ğ')!==S.normalize('g'));
+test('Unicode NFC',()=>S.normalize('s\u0327')===S.normalize('ş'));
+test('Первое «Помню»: 1 день',()=>S.schedule(null,'good',1000).due===1000+S.DAY);
+test('Первое «Легко»: 4 дня',()=>S.schedule(null,'easy',1000).interval===4);
+test('«Снова»: 10 минут',()=>S.schedule(null,'again',1000).due===601000);
+test('Успешные интервалы растут',()=>{let c;let previous=0;for(let i=0;i<5;i++){c=S.schedule(c,'good',1000);if(c.interval<=previous)return false;previous=c.interval;}return true;});
+test('Максимум 365 дней',()=>{let c;for(let i=0;i<25;i++)c=S.schedule(c,'easy',1000);return c.interval===365;});
+test('Ошибка сбрасывает серию, но не историю',()=>{let c=S.schedule(null,'good',1000);c=S.schedule(c,'again',2000);return c.successes===0&&c.lapses===1&&c.reviews===2&&c.interval===0;});
+test('Коэффициент сложности не ниже 1.3',()=>{let c;for(let i=0;i<30;i++)c=S.schedule(c,'again',1000);return c.ease===1.3;});
+test('Расчёт не меняет предыдущую карточку',()=>{const c=S.schedule(null,'good',1000),old=JSON.stringify(c);S.schedule(c,'easy',2000);return JSON.stringify(c)===old;});
+const sample = Array.from({length:35},(_,i)=>({id:'test-'+i}));
+test('Новый тур содержит 10 слов',()=>S.buildQueue(sample,{},10,1000).length===10);
+test('Три тура подряд без дневного ограничения',()=>{
+  const cards={},seen=new Set();
+  for(let i=0;i<3;i++){
+    const queue=S.buildQueue(sample,cards,10,1000);
+    if(queue.length!==10||queue.some(w=>seen.has(w.id)))return false;
+    queue.forEach(w=>{seen.add(w.id);cards[w.id]=S.schedule(null,'again',1000);});
+  }
+  return seen.size===30;
+});
+test('Срочные повторы первыми, до 10 слов всего',()=>{
+  const cards={'test-0':{due:900},'test-1':{due:800}};
+  const queue=S.buildQueue(sample,cards,10,1000);
+  return queue.length===10&&queue[0].id==='test-1'&&queue[1].id==='test-0';
+});
+test('При большом долге тур остаётся коротким',()=>{
+  const cards=Object.fromEntries(sample.slice(0,25).map(w=>[w.id,{due:500}]));
+  const queue=S.buildQueue(sample,cards,10,1000);
+  return queue.length===10&&queue.every(w=>cards[w.id]);
+});
+test('Ошибка не блокирует новые слова до срока повтора',()=>{
+  const cards={'test-0':S.schedule(null,'again',1000)};
+  return S.buildQueue(sample,cards,10,2000).length===10&&!S.buildQueue(sample,cards,10,2000).some(w=>w.id==='test-0');
+});
+test('Слово с ошибкой возвращается в назначенное время',()=>{
+  const cards={'test-0':S.schedule(null,'again',1000)};
+  return S.buildQueue(sample,cards,10,601000)[0].id==='test-0';
+});
+test('Последний тур может быть неполным',()=>S.buildQueue(sample.slice(0,3),{},10,1000).length===3);
+test('Нет новых слов — нет повтора раньше срока',()=>{
+  const cards=Object.fromEntries(sample.map(w=>[w.id,S.schedule(null,'again',1000)]));
+  return S.buildQueue(sample,cards,10,2000).length===0;
+});
+test('Режим только повторов сохраняется',()=>S.buildQueue(sample,{'test-0':{due:500}},0,1000).length===1&&S.buildQueue(sample,{},0,1000).length===0);
+test('Размер тура можно увеличить в профиле',()=>S.buildQueue(sample,{},20,1000).length===20);
+test('Новые слова перемешиваются, а не берутся по алфавиту',()=>{
+  const words=sample.slice(0,4);
+  return S.buildQueue(words,{},10,1000,()=>0).map(w=>w.id).join(',')==='test-1,test-2,test-3,test-0';
+});
+test('Выбор идёт из всего неизученного словаря',()=>{
+  const queue=S.buildQueue(sample,{},10,1000,()=>.999999);
+  const other=S.buildQueue(sample,{},10,1000,()=>.5);
+  return other.some(w=>!queue.some(q=>q.id===w.id));
+});
+test('Перемешивание не меняет порядок словаря',()=>{
+  const before=JSON.stringify(sample);S.buildQueue(sample,{},10,1000,()=>0);
+  return JSON.stringify(sample)===before;
+});
+test('В случайном туре нет дубликатов и уже начатых слов',()=>{
+  const cards={'test-0':S.schedule(null,'good',1000)};
+  const queue=S.buildQueue(sample,cards,10,2000,()=>.5);
+  return queue.length===10&&new Set(queue.map(w=>w.id)).size===10&&queue.every(w=>!cards[w.id]);
+});
+test('2463 пары: по предложению на каждое слово',()=>MOON_SENTENCES.length===MOON_WORDS.length&&sentenceIds.size===MOON_WORDS.length&&MOON_WORDS.every(w=>sentenceIds.has(w.id)));
+test('Предложения связаны с целевыми словами',()=>MOON_SENTENCES.every(s=>wordIds.get(s.id)?.tr===s.target&&s.tokens.some(t=>t.lemma===s.target)));
+test('Все заявленные исходные леммы есть в словаре',()=>MOON_SENTENCES.every(s=>s.tokens.every(t=>wordLemmas.has(t.lemma))));
+test('Каждый токен предложения снабжён леммой',()=>MOON_SENTENCES.every(s=>s.tokens.map(t=>t.text).join(' ')===s.tr));
+test('Все пары имеют перевод и грамматический разбор',()=>MOON_SENTENCES.every(s=>s.ru&&s.tr&&s.grammar&&s.note));
+test('Представлены все запрошенные грамматические группы',()=>['dolaylı anlatım','dönüşlü çatı','edilgen çatı','sıfat-fiil','zarf-fiil','-mIş sıfat-fiili','zaman bildiren yapılar'].every(g=>MOON_SENTENCES.some(s=>s.grammar.includes(g))));
+test('Переводы проходят турами по 10 без блокировки',()=>{
+  const cards={},seen=new Set();
+  for(let i=0;i<Math.ceil(MOON_SENTENCES.length/10);i++){
+    const queue=S.buildQueue(MOON_SENTENCES,cards,10,1000);
+    if(queue.length!==Math.min(10,MOON_SENTENCES.length-seen.size)||queue.some(s=>seen.has(s.id)))return false;
+    queue.forEach(s=>{seen.add(s.id);cards[s.id]=S.schedule(null,'again',1000);});
+  }
+  return seen.size===MOON_SENTENCES.length;
+});
+test('Аудирование охватывает все предложения',()=>MOON_LISTENING.length===MOON_SENTENCES.length&&MOON_LISTENING.every(x=>sentenceIds.has(x.id))&&new Set(MOON_LISTENING.map(x=>x.id)).size===MOON_SENTENCES.length);
+test('По три разных отвлекающих ответа на предложение',()=>MOON_LISTENING.every(x=>x.distractors.length===3&&new Set(x.distractors).size===3));
+test('Правильный ответ не дублируется среди отвлекающих',()=>MOON_LISTENING.every(x=>!x.distractors.includes(sentenceIds.get(x.id).ru)));
+test('Все варианты ответа непустые',()=>MOON_LISTENING.every(x=>x.distractors.every(text=>typeof text==='string'&&text.trim())));
+test('Туры аудирования не имеют дневного ограничения',()=>{
+  const cards={},seen=new Set();
+  for(let i=0;i<Math.ceil(MOON_LISTENING.length/10);i++){
+    const queue=S.buildQueue(MOON_LISTENING,cards,10,1000);
+    if(queue.length!==Math.min(10,MOON_LISTENING.length-seen.size)||queue.some(s=>seen.has(s.id)))return false;
+    queue.forEach(s=>{seen.add(s.id);cards[s.id]=S.schedule(null,'good',1000);});
+  }
+  return seen.size===MOON_LISTENING.length;
+});
+document.getElementById('results').textContent=tests.join('\n')+'\n\nУспешно: '+tests.filter(t=>t.startsWith('✓')).length+' / '+tests.length;
+</script></body></html>

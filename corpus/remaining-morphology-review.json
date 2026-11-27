@@ -1,0 +1,3443 @@
+[
+  {
+    "target": "biçimsel",
+    "surface": "değiştirmedi",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Öğretmen biçimsel hataları belirledi ama metni değiştirmedi.",
+    "ru": "Учитель выявил формальные ошибки, но не изменил текст."
+  },
+  {
+    "target": "bildirim",
+    "surface": "ertelendiğini",
+    "declared": "ertelemek",
+    "analyzer_lemmas": [
+      "Erte",
+      "erte"
+    ],
+    "tr": "Telefonuma gelen bildirimi okuyunca toplantının ertelendiğini öğrendim.",
+    "ru": "Прочитав пришедшее на телефон уведомление, я узнал, что собрание отложили."
+  },
+  {
+    "target": "bileşim",
+    "surface": "değiştirildiği",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "İlacın bileşimi değiştirildiği için doktor yeni bir açıklama yaptı.",
+    "ru": "Поскольку состав лекарства изменили, врач дал новое объяснение."
+  },
+  {
+    "target": "bilinçsiz",
+    "surface": "götürüldü",
+    "declared": "götürmek",
+    "analyzer_lemmas": [],
+    "tr": "Kazadan sonra bilinçsiz hâlde bulunan adam hastaneye götürüldü.",
+    "ru": "Мужчину, найденного после аварии без сознания, отвезли в больницу."
+  },
+  {
+    "target": "bilinmek",
+    "surface": "bilinir",
+    "declared": "bilinmek",
+    "analyzer_lemmas": [
+      "bilmek"
+    ],
+    "tr": "Bu köy eski taş evleriyle bütün bölgede bilinir.",
+    "ru": "Эта деревня известна во всём регионе своими старыми каменными домами."
+  },
+  {
+    "target": "birçok",
+    "surface": "ertelendiğini",
+    "declared": "ertelemek",
+    "analyzer_lemmas": [
+      "Erte",
+      "erte"
+    ],
+    "tr": "Birçok öğrenci sınavın ertelendiğini ancak okula gelince öğrendi.",
+    "ru": "Многие ученики узнали о переносе экзамена лишь придя в школу."
+  },
+  {
+    "target": "bireysel",
+    "surface": "çalışması",
+    "declared": "çalışma",
+    "analyzer_lemmas": [
+      "çalışmak"
+    ],
+    "tr": "Takım çalışması bitince herkes bireysel raporunu yazmaya başladı.",
+    "ru": "Когда командная работа закончилась, каждый начал писать свой индивидуальный отчёт."
+  },
+  {
+    "target": "biriciklik",
+    "surface": "biricikliğini",
+    "declared": "biriciklik",
+    "analyzer_lemmas": [
+      "biricik"
+    ],
+    "tr": "Ressam her çocuğun biricikliğini farklı renkler kullanarak göstermeye çalıştı.",
+    "ru": "Художник постарался показать уникальность каждого ребёнка, используя разные цвета."
+  },
+  {
+    "target": "birleştirmek",
+    "surface": "birleştirmeden",
+    "declared": "birleştirmek",
+    "analyzer_lemmas": [
+      "bir",
+      "birleşmek"
+    ],
+    "tr": "Usta iki boruyu birleştirmeden önce suyu kapattı.",
+    "ru": "Прежде чем соединить две трубы, мастер перекрыл воду."
+  },
+  {
+    "target": "bitkisel",
+    "surface": "hatırlattı",
+    "declared": "hatırlatmak",
+    "analyzer_lemmas": [
+      "hatırlamak"
+    ],
+    "tr": "Doktor bitkisel ürünlerin de zararlı olabileceğini hastaya hatırlattı.",
+    "ru": "Врач напомнил пациенту, что растительные продукты тоже могут быть вредными."
+  },
+  {
+    "target": "biz",
+    "surface": "hazırlanırken",
+    "declared": "hazırlanmak",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlamak"
+    ],
+    "tr": "Biz hazırlanırken annem arabada bir saat beklemiş.",
+    "ru": "Пока мы собирались, мама, оказывается, час ждала в машине."
+  },
+  {
+    "target": "borsa",
+    "surface": "açılıp",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "açmak"
+    ],
+    "tr": "Borsanın açılıp açılmadığını öğrenmek için eski bir arkadaşımı aradım.",
+    "ru": "Я позвонил старому другу, чтобы узнать, открылась ли биржа."
+  },
+  {
+    "target": "borsa",
+    "surface": "açılmadığını",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "açmak"
+    ],
+    "tr": "Borsanın açılıp açılmadığını öğrenmek için eski bir arkadaşımı aradım.",
+    "ru": "Я позвонил старому другу, чтобы узнать, открылась ли биржа."
+  },
+  {
+    "target": "boru",
+    "surface": "değiştirilince",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Mutfaktaki boru değiştirilince su yeniden akmaya başladı.",
+    "ru": "Когда трубу на кухне заменили, вода снова начала течь."
+  },
+  {
+    "target": "boş",
+    "surface": "bulamayınca",
+    "declared": "bulmak",
+    "analyzer_lemmas": [
+      "bulamak"
+    ],
+    "tr": "Otobüste boş yer bulamayınca sonraki otobüsü beklemeye karar verdik.",
+    "ru": "Не найдя свободных мест в автобусе, мы решили подождать следующий автобус."
+  },
+  {
+    "target": "boyanmak",
+    "surface": "boyanırken",
+    "declared": "boyanmak",
+    "analyzer_lemmas": [
+      "boyamak"
+    ],
+    "tr": "Annem banyoda boyanırken ben misafirler için sofrayı hazırlıyordum.",
+    "ru": "Пока мама красилась в ванной, я накрывал стол для гостей."
+  },
+  {
+    "target": "bozukluk",
+    "surface": "odaklanamıyordu",
+    "declared": "odaklanmak",
+    "analyzer_lemmas": [
+      "odak",
+      "odaklamak"
+    ],
+    "tr": "Uykusundaki bozukluk yüzünden sabah derslerine odaklanamıyordu.",
+    "ru": "Из-за нарушения сна он не мог сосредоточиться на утренних занятиях."
+  },
+  {
+    "target": "bölmek",
+    "surface": "bölmeksizin",
+    "declared": "bölmek",
+    "analyzer_lemmas": [],
+    "tr": "Ekmeği bölmeksizin masaya getirdi çünkü önce fotoğraf çekilecekti.",
+    "ru": "Он принёс хлеб на стол, не разрезая его, потому что сначала предстояло сделать фотографию."
+  },
+  {
+    "target": "bölünmek",
+    "surface": "bölündükten",
+    "declared": "bölünmek",
+    "analyzer_lemmas": [
+      "bölmek"
+    ],
+    "tr": "Sınıf üç gruba bölündükten sonra her grup farklı bir konu seçti.",
+    "ru": "После разделения класса на три группы каждая группа выбрала другую тему."
+  },
+  {
+    "target": "bulgur",
+    "surface": "bekletirken",
+    "declared": "bekletmek",
+    "analyzer_lemmas": [
+      "beklemek"
+    ],
+    "tr": "Annem bulguru sıcak suda bekletirken ben sebzeleri doğradım.",
+    "ru": "Пока мама замачивала булгур в горячей воде, я нарезал овощи."
+  },
+  {
+    "target": "bunalmak",
+    "surface": "çıkıp",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [],
+    "tr": "Kalabalıktan bunaldığımda bahçeye çıkıp biraz yalnız kalıyorum.",
+    "ru": "Когда я устаю от толпы, я выхожу в сад и немного бываю один."
+  },
+  {
+    "target": "büyüklük",
+    "surface": "büyüklüğünü",
+    "declared": "büyüklük",
+    "analyzer_lemmas": [
+      "Büyük",
+      "büyük"
+    ],
+    "tr": "Gölün büyüklüğünü görünce şaşırdım çünkü onu çok küçük sanıyordum.",
+    "ru": "Увидев размер озера, я удивился, потому что считал его очень маленьким."
+  },
+  {
+    "target": "cami",
+    "surface": "değiştirildikten",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Eski caminin kapıları değiştirildikten sonra cami halka yeniden açıldı.",
+    "ru": "После замены дверей старую мечеть вновь открыли для народа."
+  },
+  {
+    "target": "cami",
+    "surface": "açıldı",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "Açıl",
+      "açmak"
+    ],
+    "tr": "Eski caminin kapıları değiştirildikten sonra cami halka yeniden açıldı.",
+    "ru": "После замены дверей старую мечеть вновь открыли для народа."
+  },
+  {
+    "target": "canlandırmak",
+    "surface": "canlandırdı",
+    "declared": "canlandırmak",
+    "analyzer_lemmas": [
+      "Can",
+      "can",
+      "canlanmak"
+    ],
+    "tr": "Öğrenciler okudukları hikâyeyi sınıfta kısa bir oyunla canlandırdı.",
+    "ru": "Ученики разыграли прочитанный рассказ в классе в виде короткой сценки."
+  },
+  {
+    "target": "cenaze",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Cenaze boyunca sessiz kalan adam eve dönünce ağlamaya başladı.",
+    "ru": "Мужчина, молчавший на протяжении похорон, заплакал, вернувшись домой."
+  },
+  {
+    "target": "cevap",
+    "surface": "çıkıp",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [],
+    "tr": "Sorduğum soruya cevap vermeksizin odadan çıkıp gitti.",
+    "ru": "Он вышел из комнаты и ушёл, не ответив на мой вопрос."
+  },
+  {
+    "target": "ciddi",
+    "surface": "tartışmalar",
+    "declared": "tartışma",
+    "analyzer_lemmas": [
+      "tartışmak"
+    ],
+    "tr": "Bitmez tartışmalar yüzünden ciddi sorunlara çözüm bulamıyoruz.",
+    "ru": "Из-за бесконечных споров мы не можем найти решение серьёзных проблем."
+  },
+  {
+    "target": "cömertlik",
+    "surface": "cömertliği",
+    "declared": "cömertlik",
+    "analyzer_lemmas": [
+      "Cömert",
+      "cömert"
+    ],
+    "tr": "Komşuların cömertliği sayesinde evini kaybeden aile yalnız kalmadı.",
+    "ru": "Благодаря щедрости соседей семья, потерявшая дом, не осталась одна."
+  },
+  {
+    "target": "çaba",
+    "surface": "bozulan",
+    "declared": "bozulmak",
+    "analyzer_lemmas": [
+      "bozmak"
+    ],
+    "tr": "Bütün çabasına rağmen bozulan bilgisayarı yeniden çalıştıramadı.",
+    "ru": "Несмотря на все усилия, он не смог снова запустить сломавшийся компьютер."
+  },
+  {
+    "target": "çağırtmak",
+    "surface": "çağırttı",
+    "declared": "çağırtmak",
+    "analyzer_lemmas": [
+      "çağırmak"
+    ],
+    "tr": "Müdür toplantı başlamadan önce sekretere bütün çalışanları çağırttı.",
+    "ru": "Директор велел секретарю позвать всех сотрудников до начала собрания."
+  },
+  {
+    "target": "çalışılmak",
+    "surface": "çalışıldığı",
+    "declared": "çalışılmak",
+    "analyzer_lemmas": [
+      "çalışmak"
+    ],
+    "tr": "Bu konu yıllardır çalışıldığı hâlde hâlâ kesin bir sonuç yok.",
+    "ru": "Хотя эту тему изучают годами, окончательного результата до сих пор нет."
+  },
+  {
+    "target": "çalıştay",
+    "surface": "istendi",
+    "declared": "istemek",
+    "analyzer_lemmas": [
+      "is"
+    ],
+    "tr": "Çalıştay sona ermeden önce herkesten görüşünü yazması istendi.",
+    "ru": "До окончания семинара каждого попросили записать своё мнение."
+  },
+  {
+    "target": "çatışma",
+    "surface": "arkadaşlığını",
+    "declared": "arkadaşlık",
+    "analyzer_lemmas": [
+      "arkadaş"
+    ],
+    "tr": "İki komşu arasındaki çatışma çocukların arkadaşlığını da etkiledi.",
+    "ru": "Конфликт между двумя соседями повлиял и на дружбу детей."
+  },
+  {
+    "target": "çatlama",
+    "surface": "çatlamanın",
+    "declared": "çatlama",
+    "analyzer_lemmas": [
+      "çatlamak"
+    ],
+    "tr": "Usta duvardaki çatlamanın nedenini araştırmadan duvarı boyamak istemedi.",
+    "ru": "Мастер не хотел красить стену, не выяснив причину растрескивания."
+  },
+  {
+    "target": "çatlamak",
+    "surface": "konunca",
+    "declared": "koymak",
+    "analyzer_lemmas": [
+      "konmak",
+      "konu"
+    ],
+    "tr": "Çok sıcak su konunca ince cam bardak çatladı.",
+    "ru": "Когда налили очень горячую воду, тонкий стеклянный стакан треснул."
+  },
+  {
+    "target": "çatlatmak",
+    "surface": "düşürünce",
+    "declared": "düşmek",
+    "analyzer_lemmas": [
+      "düşürmek"
+    ],
+    "tr": "Çırak ağır aleti düşürünce yerdeki çanağı çatlattı.",
+    "ru": "Когда подмастерье уронил тяжёлый инструмент, стоявшая на полу миска треснула от удара."
+  },
+  {
+    "target": "çatlatmak",
+    "surface": "çatlattı",
+    "declared": "çatlatmak",
+    "analyzer_lemmas": [
+      "çatlamak"
+    ],
+    "tr": "Çırak ağır aleti düşürünce yerdeki çanağı çatlattı.",
+    "ru": "Когда подмастерье уронил тяжёлый инструмент, стоявшая на полу миска треснула от удара."
+  },
+  {
+    "target": "çekingenlik",
+    "surface": "çekingenliğini",
+    "declared": "çekingenlik",
+    "analyzer_lemmas": [
+      "çekingen"
+    ],
+    "tr": "Öğretmenin desteği sayesinde çekingenliğini aşan çocuk gruba katıldı.",
+    "ru": "Преодолев застенчивость благодаря поддержке учителя, ребёнок присоединился к группе."
+  },
+  {
+    "target": "çektirmek",
+    "surface": "çektirdi",
+    "declared": "çektirmek",
+    "analyzer_lemmas": [
+      "çekmek"
+    ],
+    "tr": "Düğünden önce gelin ile damat bahçede fotoğraf çektirdi.",
+    "ru": "Перед свадьбой жених и невеста сфотографировались в саду."
+  },
+  {
+    "target": "çeşitlilik",
+    "surface": "çeşitliliği",
+    "declared": "çeşitlilik",
+    "analyzer_lemmas": [
+      "çeşit",
+      "çeşitli"
+    ],
+    "tr": "Bahçedeki çiçeklerin çeşitliliği konukların ilgisini çekiyor.",
+    "ru": "Разнообразие цветов в саду привлекает внимание гостей."
+  },
+  {
+    "target": "çetin",
+    "surface": "güçleşmişti",
+    "declared": "güçleşmek",
+    "analyzer_lemmas": [
+      "Güç",
+      "güç"
+    ],
+    "tr": "Çetin geçen ocak boyunca köye yiyecek götürmek giderek güçleşmişti.",
+    "ru": "В течение сурового января доставлять еду в деревню становилось всё труднее."
+  },
+  {
+    "target": "çıkarım",
+    "surface": "düşünüyorum",
+    "declared": "düşünmek",
+    "analyzer_lemmas": [],
+    "tr": "Tek bir gözleme dayalı çıkarımın güvenilir olmadığını düşünüyorum.",
+    "ru": "Я считаю, что вывод, основанный на одном наблюдении, ненадёжен."
+  },
+  {
+    "target": "çıkarmak",
+    "surface": "girer",
+    "declared": "girmek",
+    "analyzer_lemmas": [],
+    "tr": "Eve girer girmez ıslanmış ayakkabılarını çıkarıp yıkandı.",
+    "ru": "Едва войдя домой, он снял промокшую обувь и помылся."
+  },
+  {
+    "target": "çıkarmak",
+    "surface": "çıkarıp",
+    "declared": "çıkarmak",
+    "analyzer_lemmas": [],
+    "tr": "Eve girer girmez ıslanmış ayakkabılarını çıkarıp yıkandı.",
+    "ru": "Едва войдя домой, он снял промокшую обувь и помылся."
+  },
+  {
+    "target": "çıkmak",
+    "surface": "çıkacağı",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkacak"
+    ],
+    "tr": "Evden çıkacağı sırada telefon çalınca geri döndü.",
+    "ru": "Когда он уже собирался выйти из дома, зазвонил телефон, и он вернулся."
+  },
+  {
+    "target": "çırpış",
+    "surface": "çırpışı",
+    "declared": "çırpış",
+    "analyzer_lemmas": [
+      "çırpmak"
+    ],
+    "tr": "Kuşun her kanat çırpışı çocuğun dikkatini çekiyordu.",
+    "ru": "Каждый взмах птичьих крыльев привлекал внимание ребёнка."
+  },
+  {
+    "target": "çirkin",
+    "surface": "güzelleştirdi",
+    "declared": "güzelleşmek",
+    "analyzer_lemmas": [
+      "güzel"
+    ],
+    "tr": "Çirkin olduğunu düşündüğü eski masayı boyayarak güzelleştirdi.",
+    "ru": "Покрасив старый стол, который казался ему некрасивым, он сделал его красивее."
+  },
+  {
+    "target": "çirkinleşmek",
+    "surface": "çirkinleşiyordu",
+    "declared": "çirkinleşmek",
+    "analyzer_lemmas": [
+      "çirkin"
+    ],
+    "tr": "Sokağa yeni evler yapıldıkça bu yaşanası köy çirkinleşiyordu.",
+    "ru": "По мере строительства новых домов на улице эта деревня, где так хотелось жить, становилась некрасивее."
+  },
+  {
+    "target": "çoğu",
+    "surface": "ertelendiğini",
+    "declared": "ertelemek",
+    "analyzer_lemmas": [
+      "Erte",
+      "erte"
+    ],
+    "tr": "Öğrencilerin çoğu sınavın ertelendiğini henüz duymamış.",
+    "ru": "Большинство учеников, оказывается, ещё не слышали, что экзамен перенесли."
+  },
+  {
+    "target": "çok",
+    "surface": "yorulduğun",
+    "declared": "yorulmak",
+    "analyzer_lemmas": [
+      "yormak"
+    ],
+    "tr": "Çok yorulduğun için bugün yemek hazırlamanı istemiyorum.",
+    "ru": "Я не хочу, чтобы ты сегодня готовил еду, потому что ты очень устал."
+  },
+  {
+    "target": "çokluk",
+    "surface": "hayranlığını",
+    "declared": "hayranlık",
+    "analyzer_lemmas": [
+      "hayran"
+    ],
+    "tr": "Çocuk bahçedeki çiçeklerin çokluğu karşısında hayranlığını saklayamadı.",
+    "ru": "Ребёнок не смог скрыть восхищения обилием цветов в саду."
+  },
+  {
+    "target": "çökmek",
+    "surface": "kapatıldı",
+    "declared": "kapatmak",
+    "analyzer_lemmas": [
+      "kapamak"
+    ],
+    "tr": "Eski köprü çöker çökmez köye giden yol kapatıldı.",
+    "ru": "Едва обрушился старый мост, как дорогу в деревню закрыли."
+  },
+  {
+    "target": "çömlek",
+    "surface": "uzaklaştırdı",
+    "declared": "uzaklaştırmak",
+    "analyzer_lemmas": [
+      "Uzak",
+      "uzak",
+      "uzaklaşmak"
+    ],
+    "tr": "Çömleği ateşten almadan önce çocukları ocaktan uzaklaştırdı.",
+    "ru": "Прежде чем снять глиняный горшок с огня, он отвёл детей от плиты."
+  },
+  {
+    "target": "çözülmek",
+    "surface": "çözülüp",
+    "declared": "çözülmek",
+    "analyzer_lemmas": [
+      "çözmek"
+    ],
+    "tr": "Müdür sorunun çözülüp çözülmediğini bize sordu.",
+    "ru": "Директор спросил нас, решена ли проблема."
+  },
+  {
+    "target": "çözülmek",
+    "surface": "çözülmediğini",
+    "declared": "çözülmek",
+    "analyzer_lemmas": [
+      "çözmek"
+    ],
+    "tr": "Müdür sorunun çözülüp çözülmediğini bize sordu.",
+    "ru": "Директор спросил нас, решена ли проблема."
+  },
+  {
+    "target": "da",
+    "surface": "giyindi",
+    "declared": "giymek",
+    "analyzer_lemmas": [
+      "giyinmek"
+    ],
+    "tr": "Kardeşim yıkanıp giyindi, babam da hazırlanacağını söyledi.",
+    "ru": "Брат помылся и оделся, а отец сказал, что тоже соберётся."
+  },
+  {
+    "target": "da",
+    "surface": "hazırlanacağını",
+    "declared": "hazırlanmak",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlamak"
+    ],
+    "tr": "Kardeşim yıkanıp giyindi, babam da hazırlanacağını söyledi.",
+    "ru": "Брат помылся и оделся, а отец сказал, что тоже соберётся."
+  },
+  {
+    "target": "damat",
+    "surface": "çektiriyordu",
+    "declared": "çektirmek",
+    "analyzer_lemmas": [
+      "çekmek"
+    ],
+    "tr": "Damat hazırlanırken gelin ailesiyle bahçede fotoğraf çektiriyordu.",
+    "ru": "Пока жених собирался, невеста фотографировалась с семьёй в саду."
+  },
+  {
+    "target": "danışman",
+    "surface": "değiştirildiğini",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Danışman önerdiği planın neden değiştirildiğini anlamak istiyordu.",
+    "ru": "Консультант хотел понять, почему предложенный им план изменили."
+  },
+  {
+    "target": "dar",
+    "surface": "geçirebilmek",
+    "declared": "geçmek",
+    "analyzer_lemmas": [
+      "geçirmek"
+    ],
+    "tr": "Masayı bu dar kapıdan geçirebilmek için ayaklarını çıkardık.",
+    "ru": "Чтобы пронести стол через эту узкую дверь, мы сняли с него ножки."
+  },
+  {
+    "target": "davranış",
+    "surface": "değişikliği",
+    "declared": "değişiklik",
+    "analyzer_lemmas": [
+      "değişik"
+    ],
+    "tr": "Öğretmen çocuğun davranışındaki değişikliği fark edince ailesini aradı.",
+    "ru": "Заметив изменение в поведении ребёнка, учитель позвонил его семье."
+  },
+  {
+    "target": "dedirtmek",
+    "surface": "dedirtiyor",
+    "declared": "dedirtmek",
+    "analyzer_lemmas": [
+      "dedirmek",
+      "demek"
+    ],
+    "tr": "Bu kadar güzel bir manzara insana burada kalmalıyım dedirtiyor.",
+    "ru": "Такой красивый пейзаж заставляет человека сказать: «Я должен остаться здесь»."
+  },
+  {
+    "target": "defa",
+    "surface": "heyecanlıyım",
+    "declared": "heyecanlı",
+    "analyzer_lemmas": [
+      "heyecan"
+    ],
+    "tr": "İlk defa tek başıma seyahat edeceğim için biraz heyecanlıyım.",
+    "ru": "Я немного волнуюсь, потому что впервые буду путешествовать один."
+  },
+  {
+    "target": "değerli",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Annemden kalan bu değerli yüzüğü kimseye vermeyeceğim.",
+    "ru": "Я никому не отдам это ценное кольцо, оставшееся от мамы."
+  },
+  {
+    "target": "değinilmek",
+    "surface": "değinilmediğini",
+    "declared": "değinilmek",
+    "analyzer_lemmas": [
+      "değinmek"
+    ],
+    "tr": "Raporda bu soruna neden değinilmediğini müdüre sordum.",
+    "ru": "Я спросил директора, почему в отчёте не затронули эту проблему."
+  },
+  {
+    "target": "değişiklik",
+    "surface": "başlayacağını",
+    "declared": "başlamak",
+    "analyzer_lemmas": [],
+    "tr": "Programdaki değişiklik yüzünden dersin ne zaman başlayacağını bilmiyoruz.",
+    "ru": "Из-за изменения в программе мы не знаем, когда начнётся урок."
+  },
+  {
+    "target": "değiştirmek",
+    "surface": "değiştirip",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Evden çıkmadan önce fikrimi değiştirip daha hafif bir manto giydim.",
+    "ru": "Перед выходом из дома я передумала и надела более лёгкое пальто."
+  },
+  {
+    "target": "deha",
+    "surface": "sanatçının",
+    "declared": "sanatçı",
+    "analyzer_lemmas": [
+      "sanat"
+    ],
+    "tr": "Genç sanatçının dehası ölümünden sonra daha iyi anlaşıldı.",
+    "ru": "Гениальность молодого художника лучше поняли после его смерти."
+  },
+  {
+    "target": "deha",
+    "surface": "anlaşıldı",
+    "declared": "anlamak",
+    "analyzer_lemmas": [
+      "an",
+      "anlaşmak"
+    ],
+    "tr": "Genç sanatçının dehası ölümünden sonra daha iyi anlaşıldı.",
+    "ru": "Гениальность молодого художника лучше поняли после его смерти."
+  },
+  {
+    "target": "deli",
+    "surface": "açıldı",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "Açıl",
+      "açmak"
+    ],
+    "tr": "Bu deli adam havanın kötü olduğunu bile bile denize açıldı.",
+    "ru": "Этот безрассудный мужчина вышел в море, прекрасно зная, что погода плохая."
+  },
+  {
+    "target": "delikli",
+    "surface": "kaşıkla",
+    "declared": "kaşık",
+    "analyzer_lemmas": [
+      "kaşıklamak"
+    ],
+    "tr": "Aşçı delikli kaşıkla haşlanmış sebzeleri sudan çıkarıp tabağa koydu.",
+    "ru": "Повар вынул сваренные овощи из воды ложкой с отверстиями и положил на тарелку."
+  },
+  {
+    "target": "delikli",
+    "surface": "çıkarıp",
+    "declared": "çıkarmak",
+    "analyzer_lemmas": [],
+    "tr": "Aşçı delikli kaşıkla haşlanmış sebzeleri sudan çıkarıp tabağa koydu.",
+    "ru": "Повар вынул сваренные овощи из воды ложкой с отверстиями и положил на тарелку."
+  },
+  {
+    "target": "dengeli",
+    "surface": "beslenmem",
+    "declared": "beslenmek",
+    "analyzer_lemmas": [
+      "Bes",
+      "beslemek"
+    ],
+    "tr": "Doktor sağlıklı kalmak için dengeli beslenmem gerektiğini söyledi.",
+    "ru": "Врач сказал, что для сохранения здоровья мне нужно сбалансированно питаться."
+  },
+  {
+    "target": "denilmek",
+    "surface": "denilince",
+    "declared": "denilmek",
+    "analyzer_lemmas": [
+      "demek"
+    ],
+    "tr": "Toplantıda yolun güvenli olduğu denilince herkes rahatladı.",
+    "ru": "Когда на собрании сказали, что дорога безопасна, все успокоились."
+  },
+  {
+    "target": "denmek",
+    "surface": "dendi",
+    "declared": "denmek",
+    "analyzer_lemmas": [
+      "de",
+      "demek"
+    ],
+    "tr": "Doktorun geleceği dendi ama saatlerdir kapı açılmadı.",
+    "ru": "Сказали, что врач придёт, но дверь уже несколько часов не открывается."
+  },
+  {
+    "target": "denmek",
+    "surface": "açılmadı",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "açmak"
+    ],
+    "tr": "Doktorun geleceği dendi ama saatlerdir kapı açılmadı.",
+    "ru": "Сказали, что врач придёт, но дверь уже несколько часов не открывается."
+  },
+  {
+    "target": "depolamak",
+    "surface": "zorundaydı",
+    "declared": "zorunda",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Kar yağmadan önce köydeki aileler hayvanlar için yeterli yiyecek depolamak zorundaydı.",
+    "ru": "До выпадения снега семьи в деревне должны были запасти достаточно еды для животных."
+  },
+  {
+    "target": "depolanmak",
+    "surface": "depolanması",
+    "declared": "depolanmak",
+    "analyzer_lemmas": [
+      "depo",
+      "depolamak"
+    ],
+    "tr": "Bu ilaçların güneş almayan karanlık bir yerde depolanması gerekiyor.",
+    "ru": "Эти лекарства нужно хранить в тёмном месте, куда не попадает солнце."
+  },
+  {
+    "target": "derece",
+    "surface": "çıkınca",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkı",
+      "çıkın"
+    ],
+    "tr": "Çocuğun ateşi kırk dereceye çıkınca annesi hemen doktoru aradı.",
+    "ru": "Когда температура ребёнка поднялась до сорока градусов, мать сразу позвонила врачу."
+  },
+  {
+    "target": "ders",
+    "surface": "anlaşılmaz",
+    "declared": "anlamak",
+    "analyzer_lemmas": [
+      "an",
+      "anlaşmak",
+      "anlaşılmaz"
+    ],
+    "tr": "Ders süresince anlaşılmaz ifadeleri defterine yazıp sonra öğretmene sordu.",
+    "ru": "Во время урока он записывал непонятные выражения в тетрадь, а потом спросил о них учителя."
+  },
+  {
+    "target": "gerçekleşmek",
+    "surface": "gerçekleşeceğini",
+    "declared": "gerçekleşmek",
+    "analyzer_lemmas": [
+      "Gerçek",
+      "gerçek"
+    ],
+    "tr": "Toplantının hangi odada gerçekleşeceğini henüz bilmiyoruz.",
+    "ru": "Мы пока не знаем, в какой комнате состоится собрание."
+  },
+  {
+    "target": "gerçekleştirilmek",
+    "surface": "gerçekleştirildi",
+    "declared": "gerçekleştirilmek",
+    "analyzer_lemmas": [
+      "Gerçek",
+      "gerçek"
+    ],
+    "tr": "Bu proje halkın desteğiyle iki yılda gerçekleştirildi.",
+    "ru": "Этот проект осуществили за два года при поддержке народа."
+  },
+  {
+    "target": "gerçekleştirmek",
+    "surface": "gerçekleştirdi",
+    "declared": "gerçekleştirmek",
+    "analyzer_lemmas": [
+      "Gerçek",
+      "gerçek"
+    ],
+    "tr": "Çocukken kurduğu hayali nihayet kendi parasıyla gerçekleştirdi.",
+    "ru": "В конце концов он осуществил мечту детства на собственные деньги."
+  },
+  {
+    "target": "gerçekten",
+    "surface": "mı",
+    "declared": "mi",
+    "analyzer_lemmas": [
+      "mı"
+    ],
+    "tr": "Bu ağır masayı gerçekten tek başına mı taşıdın?",
+    "ru": "Ты действительно нёс этот тяжёлый стол один?"
+  },
+  {
+    "target": "getirilmek",
+    "surface": "getirilince",
+    "declared": "getirilmek",
+    "analyzer_lemmas": [
+      "getirmek"
+    ],
+    "tr": "Yeni masalar getirilince eski eşyalar dışarı çıkarıldı.",
+    "ru": "Когда привезли новые столы, старые вещи вынесли наружу."
+  },
+  {
+    "target": "getirtmek",
+    "surface": "getirttik",
+    "declared": "getirtmek",
+    "analyzer_lemmas": [
+      "getirmek"
+    ],
+    "tr": "Misafirler gelmeden önce yakındaki lokantadan yemek getirttik.",
+    "ru": "До прихода гостей нам по нашему заказу привезли еду из ресторана неподалёку."
+  },
+  {
+    "target": "geveze",
+    "surface": "konuşurken",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Geveze komşumuz konuşurken ben sessizce kapıyı kapattım.",
+    "ru": "Пока наш болтливый сосед говорил, я тихо закрыл дверь."
+  },
+  {
+    "target": "gevşek",
+    "surface": "değiştirmeden",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Usta gevşek kapı kolunu değiştirmeden önce bana gösterdi.",
+    "ru": "Мастер показал мне разболтанную дверную ручку, прежде чем заменить её."
+  },
+  {
+    "target": "giderilmek",
+    "surface": "giderilinceye",
+    "declared": "giderilmek",
+    "analyzer_lemmas": [
+      "gidermek"
+    ],
+    "tr": "Evdeki sorunlar giderilinceye kadar kimse içeri girmeyecek.",
+    "ru": "Пока проблемы в доме не устранят, никто не войдёт внутрь."
+  },
+  {
+    "target": "gidermek",
+    "surface": "susuzluğumuzu",
+    "declared": "susuzluk",
+    "analyzer_lemmas": [
+      "Susuz",
+      "su",
+      "susuz"
+    ],
+    "tr": "Uzun süre yürüdükten sonra susuzluğumuzu soğuk suyla giderdik.",
+    "ru": "После долгой ходьбы мы утолили жажду холодной водой."
+  },
+  {
+    "target": "girmek",
+    "surface": "girer",
+    "declared": "girmek",
+    "analyzer_lemmas": [],
+    "tr": "Müdür odaya girer girmez herkes ayağa kalktı.",
+    "ru": "Как только директор вошёл в комнату, все встали."
+  },
+  {
+    "target": "giymek",
+    "surface": "giyinip",
+    "declared": "giymek",
+    "analyzer_lemmas": [
+      "giyinmek"
+    ],
+    "tr": "Çocuk kendi kendine giyinip kapının önünde bekledi.",
+    "ru": "Ребёнок самостоятельно оделся и стал ждать перед дверью."
+  },
+  {
+    "target": "gönderilmek",
+    "surface": "gönderildi",
+    "declared": "gönderilmek",
+    "analyzer_lemmas": [
+      "göndermek"
+    ],
+    "tr": "Hazırlanmış belgeler akşam olmadan bütün okullara gönderildi.",
+    "ru": "Подготовленные документы разослали во все школы до наступления вечера."
+  },
+  {
+    "target": "gönüllü",
+    "surface": "gönüllüler",
+    "declared": "gönüllü",
+    "analyzer_lemmas": [
+      "Gönül",
+      "gönül"
+    ],
+    "tr": "Gönüllüler köye ulaşıncaya kadar çocuklar okulda bekledi.",
+    "ru": "Дети ждали в школе, пока добровольцы не добрались до деревни."
+  },
+  {
+    "target": "görülmek",
+    "surface": "görülür",
+    "declared": "görülmek",
+    "analyzer_lemmas": [
+      "görmek"
+    ],
+    "tr": "Bu kuşlar yalnızca hava soğuduğu zaman sahilde görülür.",
+    "ru": "Этих птиц видят на берегу только тогда, когда холодает."
+  },
+  {
+    "target": "güçleşmek",
+    "surface": "güçleşiyordu",
+    "declared": "güçleşmek",
+    "analyzer_lemmas": [
+      "Güç",
+      "güç"
+    ],
+    "tr": "Kar yağmaya devam ettikçe köye ulaşmak giderek güçleşiyordu.",
+    "ru": "По мере того как продолжался снегопад, добираться до деревни становилось всё труднее."
+  },
+  {
+    "target": "güçlü",
+    "surface": "açılmamalıyız",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "açmak"
+    ],
+    "tr": "Bu kadar güçlü bir rüzgârda denize açılmamalıyız.",
+    "ru": "Нам не следует выходить в море при таком сильном ветре."
+  },
+  {
+    "target": "güçsüz",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Hastalıktan sonra güçsüz kalan çocuk merdivenleri yavaş çıktı.",
+    "ru": "Ослабевший после болезни ребёнок медленно поднялся по лестнице."
+  },
+  {
+    "target": "gülüşme",
+    "surface": "gülüşmeler",
+    "declared": "gülüşme",
+    "analyzer_lemmas": [
+      "gülüşmek"
+    ],
+    "tr": "Dışarıdaki gülüşmeler başlayınca öğretmen sınıfın kapısını kapattı.",
+    "ru": "Когда снаружи раздался смех, учитель закрыл дверь класса."
+  },
+  {
+    "target": "günaydın",
+    "surface": "konuşalım",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Günaydın, kahvaltı hazır olana kadar biraz konuşalım mı?",
+    "ru": "Доброе утро, давай немного поговорим, пока завтрак не будет готов?"
+  },
+  {
+    "target": "günaydın",
+    "surface": "mı",
+    "declared": "mi",
+    "analyzer_lemmas": [
+      "mı"
+    ],
+    "tr": "Günaydın, kahvaltı hazır olana kadar biraz konuşalım mı?",
+    "ru": "Доброе утро, давай немного поговорим, пока завтрак не будет готов?"
+  },
+  {
+    "target": "günümüz",
+    "surface": "günümüzde",
+    "declared": "günümüz",
+    "analyzer_lemmas": [
+      "gün",
+      "günü"
+    ],
+    "tr": "Günümüzde birçok insan alışverişini evden çıkmaksızın yapabiliyor.",
+    "ru": "В наше время многие могут делать покупки, не выходя из дома."
+  },
+  {
+    "target": "güvensizlik",
+    "surface": "güçleşti",
+    "declared": "güçleşmek",
+    "analyzer_lemmas": [
+      "Güç",
+      "güç"
+    ],
+    "tr": "Aralarındaki güvensizlik arttıkça birlikte çalışmaları da güçleşti.",
+    "ru": "По мере роста недоверия между ними им становилось труднее работать вместе."
+  },
+  {
+    "target": "güzelleşmek",
+    "surface": "dikilen",
+    "declared": "dikmek",
+    "analyzer_lemmas": [
+      "dikilmek"
+    ],
+    "tr": "Bahçeye dikilen çiçekler açtıkça sokak da güzelleşiyordu.",
+    "ru": "По мере того как распускались посаженные в саду цветы, улица становилась красивее."
+  },
+  {
+    "target": "güzelleşmek",
+    "surface": "güzelleşiyordu",
+    "declared": "güzelleşmek",
+    "analyzer_lemmas": [
+      "güzel"
+    ],
+    "tr": "Bahçeye dikilen çiçekler açtıkça sokak da güzelleşiyordu.",
+    "ru": "По мере того как распускались посаженные в саду цветы, улица становилась красивее."
+  },
+  {
+    "target": "güzellik",
+    "surface": "görülesi",
+    "declared": "görmek",
+    "analyzer_lemmas": [],
+    "tr": "Bu görülesi köyün güzelliğini anlamak için burada birkaç gün kalmalısın.",
+    "ru": "Чтобы оценить красоту этой деревни, которую стоит увидеть, тебе следует остаться здесь на несколько дней."
+  },
+  {
+    "target": "güzellik",
+    "surface": "güzelliğini",
+    "declared": "güzellik",
+    "analyzer_lemmas": [
+      "güzel"
+    ],
+    "tr": "Bu görülesi köyün güzelliğini anlamak için burada birkaç gün kalmalısın.",
+    "ru": "Чтобы оценить красоту этой деревни, которую стоит увидеть, тебе следует остаться здесь на несколько дней."
+  },
+  {
+    "target": "hafiflik",
+    "surface": "hafifliği",
+    "declared": "hafiflik",
+    "analyzer_lemmas": [
+      "hafif"
+    ],
+    "tr": "Bu bilgisayarın hafifliği uzun seyahatlerde büyük kolaylık sağlıyor.",
+    "ru": "Лёгкость этого компьютера очень выручает в долгих поездках."
+  },
+  {
+    "target": "haksızlık",
+    "surface": "haksızlığa",
+    "declared": "haksızlık",
+    "analyzer_lemmas": [
+      "Hak",
+      "hak"
+    ],
+    "tr": "Bu haksızlığa sessiz kalırsak aynı şey yine olabilir.",
+    "ru": "Если мы промолчим об этой несправедливости, то же самое может повториться."
+  },
+  {
+    "target": "hararet",
+    "surface": "tartışmanın",
+    "declared": "tartışma",
+    "analyzer_lemmas": [
+      "tartışmak"
+    ],
+    "tr": "Tartışmanın harareti artınca başkan herkesi sakin olmaya çağırdı.",
+    "ru": "Когда спор разгорелся, председатель призвал всех к спокойствию."
+  },
+  {
+    "target": "harç",
+    "surface": "görevliye",
+    "declared": "görevli",
+    "analyzer_lemmas": [
+      "görev"
+    ],
+    "tr": "Başvuru yapmadan önce gerekli harcı görevliye vermeniz gerekiyor.",
+    "ru": "Перед подачей заявления вам необходимо передать требуемый сбор служащему."
+  },
+  {
+    "target": "hastane",
+    "surface": "çıkacağım",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkacak"
+    ],
+    "tr": "Hastaneden çıkacağım zaman beni kimin alacağını bilmiyorum.",
+    "ru": "Я не знаю, кто заберёт меня, когда я буду выписываться из больницы."
+  },
+  {
+    "target": "hastane",
+    "surface": "alacağını",
+    "declared": "almak",
+    "analyzer_lemmas": [
+      "alacak"
+    ],
+    "tr": "Hastaneden çıkacağım zaman beni kimin alacağını bilmiyorum.",
+    "ru": "Я не знаю, кто заберёт меня, когда я буду выписываться из больницы."
+  },
+  {
+    "target": "haşlanmak",
+    "surface": "haşlanırken",
+    "declared": "haşlanmak",
+    "analyzer_lemmas": [
+      "haşlamak"
+    ],
+    "tr": "Sebzeler haşlanırken ben de sofrayı hazırlayıp ekmeği kestim.",
+    "ru": "Пока варились овощи, я накрыл на стол и нарезал хлеб."
+  },
+  {
+    "target": "haşlanmak",
+    "surface": "hazırlayıp",
+    "declared": "hazırlamak",
+    "analyzer_lemmas": [],
+    "tr": "Sebzeler haşlanırken ben de sofrayı hazırlayıp ekmeği kestim.",
+    "ru": "Пока варились овощи, я накрыл на стол и нарезал хлеб."
+  },
+  {
+    "target": "hatıra",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Bu eski saat dedemden kalan en değerli hatıramdır.",
+    "ru": "Эти старые часы — самая дорогая для меня память о дедушке."
+  },
+  {
+    "target": "hatırlatmak",
+    "surface": "hatırlattı",
+    "declared": "hatırlatmak",
+    "analyzer_lemmas": [
+      "hatırlamak"
+    ],
+    "tr": "Arkadaşım yarınki toplantıya geç kalmamamı bana yeniden hatırlattı.",
+    "ru": "Друг ещё раз напомнил мне, чтобы я не опоздал на завтрашнее собрание."
+  },
+  {
+    "target": "hayranlık",
+    "surface": "hayranlıkla",
+    "declared": "hayranlık",
+    "analyzer_lemmas": [],
+    "tr": "Çocuklar, ustanın yaptığı küçük masaya hayranlıkla bakıyordu.",
+    "ru": "Дети с восхищением смотрели на маленький стол, который сделал мастер."
+  },
+  {
+    "target": "hazırlamak",
+    "surface": "hazırlanırken",
+    "declared": "hazırlanmak",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlamak"
+    ],
+    "tr": "Annem hazırlanırken ben misafirler için kahvaltı hazırladım.",
+    "ru": "Пока мама собиралась, я приготовил завтрак для гостей."
+  },
+  {
+    "target": "hazırlıklı",
+    "surface": "hazırlıklıydı",
+    "declared": "hazırlıklı",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlık"
+    ],
+    "tr": "Takım, beklenmedik sorunlara karşı bu kez oldukça hazırlıklıydı.",
+    "ru": "На этот раз команда была довольно хорошо подготовлена к неожиданным проблемам."
+  },
+  {
+    "target": "hepsi",
+    "surface": "değerlendirildi",
+    "declared": "değerlendirmek",
+    "analyzer_lemmas": [
+      "Değer",
+      "değer",
+      "değerlenmek"
+    ],
+    "tr": "Toplantıda önerilen çözümlerin hepsi tek tek değerlendirildi.",
+    "ru": "Все решения, предложенные на собрании, рассмотрели по одному."
+  },
+  {
+    "target": "heyecan",
+    "surface": "başlayacağı",
+    "declared": "başlamak",
+    "analyzer_lemmas": [],
+    "tr": "Konuşmaya başlayacağı sırada heyecandan elleri titremeye başladı.",
+    "ru": "Когда он собирался начать говорить, у него от волнения начали дрожать руки."
+  },
+  {
+    "target": "heyecanlandırmak",
+    "surface": "heyecanlandırdı",
+    "declared": "heyecanlandırmak",
+    "analyzer_lemmas": [
+      "heyecan",
+      "heyecanlanmak"
+    ],
+    "tr": "Yıllar sonra eski öğretmenimi görmek beni çok heyecanlandırdı.",
+    "ru": "Встреча с моим прежним учителем спустя годы очень взволновала меня."
+  },
+  {
+    "target": "heyecanlanmak",
+    "surface": "başlayacağı",
+    "declared": "başlamak",
+    "analyzer_lemmas": [],
+    "tr": "Kardeşim konuşmaya başlayacağı zaman her defasında heyecanlanır.",
+    "ru": "Мой брат волнуется каждый раз, когда собирается начать говорить."
+  },
+  {
+    "target": "hız",
+    "surface": "düşürdü",
+    "declared": "düşmek",
+    "analyzer_lemmas": [
+      "düşürmek"
+    ],
+    "tr": "Yağmur başlayınca şoför hızını yarıya düşürdü.",
+    "ru": "Когда начался дождь, водитель снизил скорость вдвое."
+  },
+  {
+    "target": "hissettirmek",
+    "surface": "hissettirdi",
+    "declared": "hissettirmek",
+    "analyzer_lemmas": [
+      "hissetmek"
+    ],
+    "tr": "Öğretmenin desteği, öğrencilere yalnız olmadıklarını hissettirdi.",
+    "ru": "Поддержка учителя дала ученикам почувствовать, что они не одни."
+  },
+  {
+    "target": "husus",
+    "surface": "açıklığa",
+    "declared": "açıklık",
+    "analyzer_lemmas": [
+      "Açık",
+      "açık"
+    ],
+    "tr": "Anlaşmayı kabul etmeden önce şu iki hususu açıklığa kavuşturalım.",
+    "ru": "Прежде чем соглашаться на договорённость, давай проясним эти два вопроса."
+  },
+  {
+    "target": "huysuzluk",
+    "surface": "huysuzluğu",
+    "declared": "huysuzluk",
+    "analyzer_lemmas": [
+      "huy"
+    ],
+    "tr": "Çocuğun huysuzluğu yüzünden bütün aile gece boyunca uyuyamadı.",
+    "ru": "Из-за капризов ребёнка вся семья всю ночь не могла спать."
+  },
+  {
+    "target": "huzurevi",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Huzurevinde kalan dedemi her hafta ziyaret ederiz.",
+    "ru": "Мы каждую неделю навещаем дедушку, живущего в доме престарелых."
+  },
+  {
+    "target": "huzursuz",
+    "surface": "alamadığı",
+    "declared": "almak",
+    "analyzer_lemmas": [],
+    "tr": "Annem, benden haber alamadığı zaman çok huzursuz olur.",
+    "ru": "Мама очень беспокоится, когда не может получить от меня вестей."
+  },
+  {
+    "target": "hücre",
+    "surface": "toplandı",
+    "declared": "toplanmak",
+    "analyzer_lemmas": [
+      "top",
+      "toplamak"
+    ],
+    "tr": "Öğrenciler hücrenin yapısını incelemek için sınıfta toplandı.",
+    "ru": "Студенты собрались в классе, чтобы изучить строение клетки."
+  },
+  {
+    "target": "ısıtılmak",
+    "surface": "ısıtılmadan",
+    "declared": "ısıtılmak",
+    "analyzer_lemmas": [
+      "ısıtmak"
+    ],
+    "tr": "Yemek iyi ısıtılmadan masaya konduğu için soğuktu.",
+    "ru": "Еда была холодной, потому что её поставили на стол, не разогрев как следует."
+  },
+  {
+    "target": "ısıtılmak",
+    "surface": "konduğu",
+    "declared": "koymak",
+    "analyzer_lemmas": [
+      "konmak"
+    ],
+    "tr": "Yemek iyi ısıtılmadan masaya konduğu için soğuktu.",
+    "ru": "Еда была холодной, потому что её поставили на стол, не разогрев как следует."
+  },
+  {
+    "target": "ısıtma",
+    "surface": "değiştirilinceye",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Okulun ısıtma sistemi değiştirilinceye kadar burada çalışamayız.",
+    "ru": "Мы не сможем здесь работать, пока систему отопления школы не заменят."
+  },
+  {
+    "target": "ıslanmak",
+    "surface": "beklerken",
+    "declared": "beklemek",
+    "analyzer_lemmas": [
+      "Beklerken",
+      "bek"
+    ],
+    "tr": "Otobüs gelene kadar yağmurda beklerken iyice ıslandık.",
+    "ru": "Пока мы ждали под дождём, до приезда автобуса мы основательно промокли."
+  },
+  {
+    "target": "ıslatma",
+    "surface": "tutulursa",
+    "declared": "tutmak",
+    "analyzer_lemmas": [
+      "tutulmak"
+    ],
+    "tr": "Nohudun ıslatma süresi kısa tutulursa pişmesi daha uzun sürer.",
+    "ru": "Если время замачивания нута сократить, он будет вариться дольше."
+  },
+  {
+    "target": "ıslatmak",
+    "surface": "ıslattığım",
+    "declared": "ıslatmak",
+    "analyzer_lemmas": [
+      "ıslamak"
+    ],
+    "tr": "Fasulyeleri akşamdan ıslattığım için sabah kolayca pişirdim.",
+    "ru": "Поскольку я замочил фасоль с вечера, утром я легко её сварил."
+  },
+  {
+    "target": "idam",
+    "surface": "konuşmasında",
+    "declared": "konuşma",
+    "analyzer_lemmas": [
+      "konuşmak"
+    ],
+    "tr": "Başkan, konuşmasında idam cezasının kaldırılmasını istedi.",
+    "ru": "Председатель в своей речи потребовал отменить смертную казнь."
+  },
+  {
+    "target": "idam",
+    "surface": "kaldırılmasını",
+    "declared": "kaldırmak",
+    "analyzer_lemmas": [
+      "kalmak"
+    ],
+    "tr": "Başkan, konuşmasında idam cezasının kaldırılmasını istedi.",
+    "ru": "Председатель в своей речи потребовал отменить смертную казнь."
+  },
+  {
+    "target": "ihtiras",
+    "surface": "tartışmalara",
+    "declared": "tartışma",
+    "analyzer_lemmas": [
+      "tartışmak"
+    ],
+    "tr": "Genç adamın başarı ihtirası, ailesinde bitmez tartışmalara yol açıyordu.",
+    "ru": "Страсть молодого человека к успеху вызывала в его семье нескончаемые споры."
+  },
+  {
+    "target": "iklim",
+    "surface": "yetiştirmeye",
+    "declared": "yetiştirmek",
+    "analyzer_lemmas": [
+      "yetişmek"
+    ],
+    "tr": "Bu bölgenin iklimi değiştikçe köydeki aileler farklı ürünler yetiştirmeye başladı.",
+    "ru": "По мере изменения климата этого региона деревенские семьи стали выращивать другие культуры."
+  },
+  {
+    "target": "ilan",
+    "surface": "ertelendiğini",
+    "declared": "ertelemek",
+    "analyzer_lemmas": [
+      "Erte",
+      "erte"
+    ],
+    "tr": "Kapıya asılmış ilanı okuyunca toplantının ertelendiğini öğrendik.",
+    "ru": "Прочитав объявление, вывешенное на двери, мы узнали, что собрание перенесли."
+  },
+  {
+    "target": "iletmek",
+    "surface": "değiştirmeksizin",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Sekreter, müdürün sözlerini bize değiştirmeksizin iletti.",
+    "ru": "Секретарь передал нам слова директора без изменений."
+  },
+  {
+    "target": "ilham",
+    "surface": "görülesi",
+    "declared": "görmek",
+    "analyzer_lemmas": [],
+    "tr": "Bu görülesi manzara, ressama yeni bir tablo için ilham verdi.",
+    "ru": "Этот пейзаж, на который стоит посмотреть, вдохновил художника на новую картину."
+  },
+  {
+    "target": "ilk",
+    "surface": "alacağım",
+    "declared": "almak",
+    "analyzer_lemmas": [
+      "alacak"
+    ],
+    "tr": "İlk aylığımı alınca anneme istediği paltoyu alacağım.",
+    "ru": "Когда получу первую зарплату, я куплю маме пальто, которое она хочет."
+  },
+  {
+    "target": "imek",
+    "surface": "iken",
+    "declared": "imek",
+    "analyzer_lemmas": [
+      "iken"
+    ],
+    "tr": "Ben çocuk iken bu sokakta hiç araba yoktu.",
+    "ru": "Когда я был ребёнком, на этой улице совсем не было машин."
+  },
+  {
+    "target": "ince",
+    "surface": "yırtılabileceğini",
+    "declared": "yırtılmak",
+    "analyzer_lemmas": [
+      "yırtmak"
+    ],
+    "tr": "Bu ince elbisenin yıkanırken kolayca yırtılabileceğini unutma.",
+    "ru": "Не забывай, что это тонкое платье может легко порваться при стирке."
+  },
+  {
+    "target": "inceleme",
+    "surface": "verilmeyecek",
+    "declared": "vermek",
+    "analyzer_lemmas": [],
+    "tr": "İnceleme tamamlanıncaya kadar ürünlerin satılmasına izin verilmeyecek.",
+    "ru": "Продажу продукции не разрешат, пока проверка не завершится."
+  },
+  {
+    "target": "incelenmek",
+    "surface": "incelenmediğini",
+    "declared": "incelenmek",
+    "analyzer_lemmas": [
+      "ince",
+      "incelemek"
+    ],
+    "tr": "Şikâyetin neden henüz incelenmediğini öğrenmek için müdürü aradım.",
+    "ru": "Я позвонил директору, чтобы узнать, почему жалобу ещё не рассмотрели."
+  },
+  {
+    "target": "kullanılmak",
+    "surface": "kullanılıyor",
+    "declared": "kullanılmak",
+    "analyzer_lemmas": [
+      "kul",
+      "kullanmak"
+    ],
+    "tr": "Bu oda yalnızca misafirler geldiği zaman kullanılıyor.",
+    "ru": "Этой комнатой пользуются только тогда, когда приезжают гости."
+  },
+  {
+    "target": "kullanım",
+    "surface": "değiştirmememi",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Doktor, ilacın kullanım süresini değiştirmememi istedi.",
+    "ru": "Врач попросил меня не менять продолжительность применения лекарства."
+  },
+  {
+    "target": "kurulmak",
+    "surface": "kurulacağı",
+    "declared": "kurulmak",
+    "analyzer_lemmas": [
+      "kurmak"
+    ],
+    "tr": "Köyde yeni bir okul kurulacağı söylenince herkes sevindi.",
+    "ru": "Все обрадовались, когда объявили, что в деревне откроют новую школу."
+  },
+  {
+    "target": "kuruluş",
+    "surface": "evsizlere",
+    "declared": "evsiz",
+    "analyzer_lemmas": [
+      "ev"
+    ],
+    "tr": "Bu kuruluş, evsizlere sonbahar boyunca sıcak yemek veriyor.",
+    "ru": "Эта организация всю осень даёт бездомным горячую еду."
+  },
+  {
+    "target": "kusursuz",
+    "surface": "sanatçının",
+    "declared": "sanatçı",
+    "analyzer_lemmas": [
+      "sanat"
+    ],
+    "tr": "Yönetmen, genç sanatçının kusursuz bir oyun sergilediğini söyledi.",
+    "ru": "Режиссёр сказал, что молодой артист сыграл безупречно."
+  },
+  {
+    "target": "küçük",
+    "surface": "giyinmeyi",
+    "declared": "giymek",
+    "analyzer_lemmas": [
+      "giyinmek"
+    ],
+    "tr": "Küçük kardeşim, kendi başına giyinmeyi yeni öğrendi.",
+    "ru": "Мой младший брат только недавно научился одеваться самостоятельно."
+  },
+  {
+    "target": "kül",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Ateş söndükten sonra kalan kül, bahçeye atıldı.",
+    "ru": "Оставшуюся после того, как огонь погас, золу выбросили в сад."
+  },
+  {
+    "target": "lezzet",
+    "surface": "değiştirmemek",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Çorbanın lezzetini değiştirmemek için fazla karabiber eklemedim.",
+    "ru": "Я не добавил много чёрного перца, чтобы не изменить вкус супа."
+  },
+  {
+    "target": "lider",
+    "surface": "konuşurken",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Grubun lideri konuşurken diğer üyeler sessizce onu dinledi.",
+    "ru": "Пока лидер группы говорил, остальные участники молча его слушали."
+  },
+  {
+    "target": "liste",
+    "surface": "çıkacağım",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkacak"
+    ],
+    "tr": "Alışverişe çıkacağım zaman listeyi evde unuttuğumu fark ettim.",
+    "ru": "Собираясь за покупками, я заметил, что забыл список дома."
+  },
+  {
+    "target": "listelemek",
+    "surface": "soyadlarına",
+    "declared": "soyadı",
+    "analyzer_lemmas": [
+      "soyad"
+    ],
+    "tr": "Sekreter, toplantıya katılacak kişileri soyadlarına göre listeledi.",
+    "ru": "Секретарь составил список участников предстоящего собрания по фамилиям."
+  },
+  {
+    "target": "madde",
+    "surface": "okumaksızın",
+    "declared": "okumak",
+    "analyzer_lemmas": [],
+    "tr": "Anlaşmanın son maddesini okumaksızın belgeyi kabul etmeyin.",
+    "ru": "Не принимайте документ, не прочитав последний пункт соглашения."
+  },
+  {
+    "target": "mali",
+    "surface": "alınmayacak",
+    "declared": "almak",
+    "analyzer_lemmas": [
+      "alınmak"
+    ],
+    "tr": "Şirketin mali durumu düzelmediği sürece yeni işçi alınmayacak.",
+    "ru": "Пока финансовое положение фирмы не улучшится, новых рабочих нанимать не будут."
+  },
+  {
+    "target": "mantık",
+    "surface": "zorlanıyorum",
+    "declared": "zorlanmak",
+    "analyzer_lemmas": [
+      "zor",
+      "zorlamak"
+    ],
+    "tr": "Bu kararın arkasındaki mantığı anlamakta gerçekten zorlanıyorum.",
+    "ru": "Мне действительно трудно понять логику этого решения."
+  },
+  {
+    "target": "manto",
+    "surface": "yırtılmış",
+    "declared": "yırtılmak",
+    "analyzer_lemmas": [
+      "yırtmak"
+    ],
+    "tr": "Annem, yırtılmış mantosunu atmadan önce bana gösterdi.",
+    "ru": "Прежде чем выбросить порванное пальто, мама показала его мне."
+  },
+  {
+    "target": "maruz",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Uzun süre gürültüye maruz kalan işçiler doktora gönderildi.",
+    "ru": "Рабочих, долго подвергавшихся шуму, направили к врачу."
+  },
+  {
+    "target": "masa",
+    "surface": "konmuş",
+    "declared": "koymak",
+    "analyzer_lemmas": [
+      "konmak"
+    ],
+    "tr": "Üzerine sıcak tencere konmuş masada bir iz kalmış.",
+    "ru": "На столе, на который поставили горячую кастрюлю, остался след."
+  },
+  {
+    "target": "mercimek",
+    "surface": "koyup",
+    "declared": "koymak",
+    "analyzer_lemmas": [],
+    "tr": "Mercimeği yıkadıktan sonra tencereye koyup üzerine su ekledim.",
+    "ru": "Промыв чечевицу, я положил её в кастрюлю и залил водой."
+  },
+  {
+    "target": "merhaba",
+    "surface": "girer",
+    "declared": "girmek",
+    "analyzer_lemmas": [],
+    "tr": "İçeri girer girmez herkese neşeli bir sesle merhaba dedi.",
+    "ru": "Войдя внутрь, он сразу весело поздоровался со всеми."
+  },
+  {
+    "target": "merhametli",
+    "surface": "yaşlılara",
+    "declared": "yaşlı",
+    "analyzer_lemmas": [
+      "yaş"
+    ],
+    "tr": "Merhametli komşumuz, yalnız yaşayan yaşlılara her gün yemek götürüyor.",
+    "ru": "Наша милосердная соседка каждый день приносит еду одиноким старикам."
+  },
+  {
+    "target": "merkez",
+    "surface": "musunuz",
+    "declared": "mi",
+    "analyzer_lemmas": [
+      "Mu",
+      "mu"
+    ],
+    "tr": "Şehir merkezine giden otobüsün nereden kalktığını biliyor musunuz?",
+    "ru": "Вы знаете, откуда отправляется автобус, идущий в центр города?"
+  },
+  {
+    "target": "mesai",
+    "surface": "tamamlayabilmek",
+    "declared": "tamamlamak",
+    "analyzer_lemmas": [],
+    "tr": "Mesai bitmeden raporu tamamlayabilmek için öğle yemeğine çıkmadım.",
+    "ru": "Чтобы успеть закончить отчёт до конца рабочего дня, я не пошёл на обед."
+  },
+  {
+    "target": "meşhur",
+    "surface": "okunası",
+    "declared": "okumak",
+    "analyzer_lemmas": [],
+    "tr": "Meşhur yazarın okunası romanı, kütüphanemize ancak dün getirilebildi.",
+    "ru": "Роман знаменитого писателя, который стоит прочитать, смогли доставить в нашу библиотеку лишь вчера."
+  },
+  {
+    "target": "meşhur",
+    "surface": "getirilebildi",
+    "declared": "getirmek",
+    "analyzer_lemmas": [],
+    "tr": "Meşhur yazarın okunası romanı, kütüphanemize ancak dün getirilebildi.",
+    "ru": "Роман знаменитого писателя, который стоит прочитать, смогли доставить в нашу библиотеку лишь вчера."
+  },
+  {
+    "target": "mezun",
+    "surface": "kalacak",
+    "declared": "kalmak",
+    "analyzer_lemmas": [],
+    "tr": "Yeni mezun, iş bulana kadar ailesinin yanında kalacak.",
+    "ru": "Недавний выпускник будет жить у семьи, пока не найдёт работу."
+  },
+  {
+    "target": "mi",
+    "surface": "mı",
+    "declared": "mi",
+    "analyzer_lemmas": [
+      "mı"
+    ],
+    "tr": "Yarın bizimle denize gelmek mi istiyorsun, evde kalmak mı?",
+    "ru": "Ты хочешь завтра пойти с нами на море или остаться дома?"
+  },
+  {
+    "target": "millet",
+    "surface": "zorluklara",
+    "declared": "zorluk",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Millet, savaş boyunca bütün zorluklara rağmen birbirine destek oldu.",
+    "ru": "На протяжении всей войны люди поддерживали друг друга, несмотря на все трудности."
+  },
+  {
+    "target": "millî",
+    "surface": "hazırlandı",
+    "declared": "hazırlamak",
+    "analyzer_lemmas": [
+      "hazır"
+    ],
+    "tr": "Millî takımın üyeleri, maça çıkmadan önce birlikte hazırlandı.",
+    "ru": "Участники национальной сборной вместе готовились перед выходом на матч."
+  },
+  {
+    "target": "miras",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Kardeşler, babalarından kalan mirası kavga etmeksizin paylaştı.",
+    "ru": "Братья и сёстры разделили наследство отца без ссоры."
+  },
+  {
+    "target": "misafirlik",
+    "surface": "konuşurken",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Misafirlik boyunca çocuklar, büyükler konuşurken sessizce oyun oynadı.",
+    "ru": "Всё время в гостях дети тихо играли, пока взрослые разговаривали."
+  },
+  {
+    "target": "mutluluk",
+    "surface": "yorgunluğumu",
+    "declared": "yorgunluk",
+    "analyzer_lemmas": [
+      "yorgun"
+    ],
+    "tr": "Çocukların gözlerindeki mutluluk, bütün yorgunluğumu unutturdu.",
+    "ru": "Счастье в глазах детей заставило меня забыть всю усталость."
+  },
+  {
+    "target": "mücadele",
+    "surface": "hastalıkla",
+    "declared": "hastalık",
+    "analyzer_lemmas": [],
+    "tr": "Hastalıkla mücadele süresince ailesi ona her gün destek oldu.",
+    "ru": "На протяжении борьбы с болезнью семья поддерживала его каждый день."
+  },
+  {
+    "target": "mükemmel",
+    "surface": "bitiremiyorum",
+    "declared": "bitirmek",
+    "analyzer_lemmas": [],
+    "tr": "Her şeyi mükemmel yapmak isterken bazen işi bitiremiyorum.",
+    "ru": "Стремясь сделать всё идеально, я порой не могу закончить работу."
+  },
+  {
+    "target": "müşteri",
+    "surface": "değiştirilmesini",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Müşteri, aldığı elbisenin rengini beğenmediği için değiştirilmesini istedi.",
+    "ru": "Покупательница попросила заменить купленное платье, потому что ей не понравился его цвет."
+  },
+  {
+    "target": "müthiş",
+    "surface": "görülesi",
+    "declared": "görmek",
+    "analyzer_lemmas": [],
+    "tr": "Dağın tepesinde gerçekten görülesi, müthiş bir manzara vardı.",
+    "ru": "На вершине горы был потрясающий вид, который действительно стоило увидеть."
+  },
+  {
+    "target": "müzik",
+    "surface": "odaklanamıyorum",
+    "declared": "odaklanmak",
+    "analyzer_lemmas": [
+      "odak",
+      "odaklamak"
+    ],
+    "tr": "Yan odadan gelen müzik yüzünden dersime odaklanamıyorum.",
+    "ru": "Из-за музыки из соседней комнаты я не могу сосредоточиться на занятиях."
+  },
+  {
+    "target": "müzisyen",
+    "surface": "dinleyicilerin",
+    "declared": "dinleyici",
+    "analyzer_lemmas": [],
+    "tr": "Konserden sonra müzisyen, dinleyicilerin sorularını büyük bir dikkatle cevapladı.",
+    "ru": "После концерта музыкант очень внимательно ответил на вопросы слушателей."
+  },
+  {
+    "target": "nazik",
+    "surface": "getirilmiş",
+    "declared": "getirmek",
+    "analyzer_lemmas": [],
+    "tr": "Güler yüzlü, nazik garson yanlış getirilmiş siparişimizi hemen değiştirdi.",
+    "ru": "Улыбчивый, вежливый официант сразу заменил наш неправильно принесённый заказ."
+  },
+  {
+    "target": "nazik",
+    "surface": "değiştirdi",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Güler yüzlü, nazik garson yanlış getirilmiş siparişimizi hemen değiştirdi.",
+    "ru": "Улыбчивый, вежливый официант сразу заменил наш неправильно принесённый заказ."
+  },
+  {
+    "target": "neden",
+    "surface": "ertelendiğini",
+    "declared": "ertelemek",
+    "analyzer_lemmas": [
+      "Erte",
+      "erte"
+    ],
+    "tr": "Toplantının neden ertelendiğini bize kimse açıklamadı.",
+    "ru": "Никто не объяснил нам, почему перенесли собрание."
+  },
+  {
+    "target": "negatif",
+    "surface": "çıkınca",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkı",
+      "çıkın"
+    ],
+    "tr": "Test sonucu negatif çıkınca doktor ilaca gerek olmadığını söyledi.",
+    "ru": "Когда результат теста оказался отрицательным, врач сказал, что лекарство не нужно."
+  },
+  {
+    "target": "nişanlı",
+    "surface": "yaşayacaklarına",
+    "declared": "yaşamak",
+    "analyzer_lemmas": [],
+    "tr": "Nişanlı çift, evlenmeden önce nerede yaşayacaklarına birlikte karar verdi.",
+    "ru": "Помолвленная пара до свадьбы вместе решила, где будет жить."
+  },
+  {
+    "target": "nohut",
+    "surface": "konuldu",
+    "declared": "koymak",
+    "analyzer_lemmas": [
+      "konmak"
+    ],
+    "tr": "Nohut daha çabuk pişsin diye akşamdan suya konuldu.",
+    "ru": "Нут замочили с вечера, чтобы он приготовился быстрее."
+  },
+  {
+    "target": "numaralı",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Üç numaralı odada kalan misafir, sabah erken ayrılmış.",
+    "ru": "Говорят, гость из комнаты номер три уехал рано утром."
+  },
+  {
+    "target": "odaklanmak",
+    "surface": "odaklanamıyorum",
+    "declared": "odaklanmak",
+    "analyzer_lemmas": [
+      "odak",
+      "odaklamak"
+    ],
+    "tr": "Telefonumu kapatmadığım sürece yazdığım rapora odaklanamıyorum.",
+    "ru": "Пока я не выключу телефон, я не могу сосредоточиться на отчёте, который пишу."
+  },
+  {
+    "target": "ofis",
+    "surface": "çıkacağım",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkacak"
+    ],
+    "tr": "Ofisten çıkacağım sırada müdür arayıp biraz daha kalmamı istedi.",
+    "ru": "Когда я уже собирался выйти из офиса, директор позвонил и попросил меня остаться ещё немного."
+  },
+  {
+    "target": "ofis",
+    "surface": "arayıp",
+    "declared": "aramak",
+    "analyzer_lemmas": [],
+    "tr": "Ofisten çıkacağım sırada müdür arayıp biraz daha kalmamı istedi.",
+    "ru": "Когда я уже собирался выйти из офиса, директор позвонил и попросил меня остаться ещё немного."
+  },
+  {
+    "target": "oğul",
+    "surface": "giyinip",
+    "declared": "giymek",
+    "analyzer_lemmas": [
+      "giyinmek"
+    ],
+    "tr": "Oğlum kendi kendine giyinip okula gitmeye hazırlanıyor.",
+    "ru": "Мой сын самостоятельно одевается и готовится идти в школу."
+  },
+  {
+    "target": "oğul",
+    "surface": "hazırlanıyor",
+    "declared": "hazırlanmak",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlamak"
+    ],
+    "tr": "Oğlum kendi kendine giyinip okula gitmeye hazırlanıyor.",
+    "ru": "Мой сын самостоятельно одевается и готовится идти в школу."
+  },
+  {
+    "target": "okur",
+    "surface": "değiştiren",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Romanın sonunu değiştiren yazar, okurların tepkisini merak ediyor.",
+    "ru": "Писателю, изменившему конец романа, интересно, как отреагируют читатели."
+  },
+  {
+    "target": "olası",
+    "surface": "bekletildi",
+    "declared": "bekletmek",
+    "analyzer_lemmas": [
+      "beklemek"
+    ],
+    "tr": "Olası bir kazaya karşı yol boyunca polisler bekletildi.",
+    "ru": "На случай возможной аварии вдоль дороги разместили полицейских."
+  },
+  {
+    "target": "olgunlaşmak",
+    "surface": "olgunlaştıkça",
+    "declared": "olgunlaşmak",
+    "analyzer_lemmas": [
+      "olgun"
+    ],
+    "tr": "Ağaçtaki meyveler olgunlaştıkça kuşlar bahçeye daha sık geliyor.",
+    "ru": "По мере созревания плодов на дереве птицы всё чаще прилетают в сад."
+  },
+  {
+    "target": "olumlu",
+    "surface": "alırsam",
+    "declared": "almak",
+    "analyzer_lemmas": [],
+    "tr": "Başvurum için olumlu cevap alırsam gelecek hafta işe başlayacağım.",
+    "ru": "Если на мою заявку придёт положительный ответ, я начну работать на следующей неделе."
+  },
+  {
+    "target": "oluşturmak",
+    "surface": "oluşturdu",
+    "declared": "oluşturmak",
+    "analyzer_lemmas": [
+      "oluşmak"
+    ],
+    "tr": "Öğrenciler, proje üzerinde birlikte çalışmak için küçük gruplar oluşturdu.",
+    "ru": "Ученики создали небольшие группы, чтобы вместе работать над проектом."
+  },
+  {
+    "target": "onaylanmak",
+    "surface": "onaylanır",
+    "declared": "onaylanmak",
+    "analyzer_lemmas": [
+      "Onay",
+      "onay",
+      "onaylamak"
+    ],
+    "tr": "Proje onaylanır onaylanmaz malzemeler sipariş edilecek.",
+    "ru": "Как только проект будет утверждён, материалы закажут."
+  },
+  {
+    "target": "onaylanmak",
+    "surface": "onaylanmaz",
+    "declared": "onaylanmak",
+    "analyzer_lemmas": [
+      "Onay",
+      "onay",
+      "onaylamak"
+    ],
+    "tr": "Proje onaylanır onaylanmaz malzemeler sipariş edilecek.",
+    "ru": "Как только проект будет утверждён, материалы закажут."
+  },
+  {
+    "target": "onca",
+    "surface": "alabildik",
+    "declared": "almak",
+    "analyzer_lemmas": [],
+    "tr": "Onca yıl çalıştıktan sonra küçük bir ev alabildik.",
+    "ru": "После стольких лет работы мы смогли купить небольшой дом."
+  },
+  {
+    "target": "organik",
+    "surface": "yetiştirildiğini",
+    "declared": "yetiştirmek",
+    "analyzer_lemmas": [
+      "yetişmek"
+    ],
+    "tr": "Pazarda satılan organik sebzelerin nerede yetiştirildiğini merak ediyorum.",
+    "ru": "Мне интересно, где выращивают органические овощи, продающиеся на рынке."
+  },
+  {
+    "target": "orta",
+    "surface": "konuşmamı",
+    "declared": "konuşma",
+    "analyzer_lemmas": [
+      "konuşmak"
+    ],
+    "tr": "Toplantının ortasında telefon çalınca konuşmamı kesmek zorunda kaldım.",
+    "ru": "Когда посреди совещания зазвонил телефон, мне пришлось прервать выступление."
+  },
+  {
+    "target": "oynamak",
+    "surface": "başlayana",
+    "declared": "başlamak",
+    "analyzer_lemmas": [],
+    "tr": "Çocuklar yağmur başlayana kadar bahçede misket oynadı.",
+    "ru": "Дети играли в шарики в саду, пока не начался дождь."
+  },
+  {
+    "target": "oynanmak",
+    "surface": "oynanacak",
+    "declared": "oynanmak",
+    "analyzer_lemmas": [
+      "oynamak"
+    ],
+    "tr": "Hava güzel olduğu için oyun bu akşam bahçede oynanacak.",
+    "ru": "Поскольку погода хорошая, сегодня вечером пьесу сыграют в саду."
+  },
+  {
+    "target": "öbek",
+    "surface": "toplandı",
+    "declared": "toplanmak",
+    "analyzer_lemmas": [
+      "top",
+      "toplamak"
+    ],
+    "tr": "Öğrenciler, öğretmenin gösterdiği ağaçların altında öbek öbek toplandı.",
+    "ru": "Ученики собрались группками под деревьями, которые указал учитель."
+  },
+  {
+    "target": "ödünç",
+    "surface": "getireceğim",
+    "declared": "getirmek",
+    "analyzer_lemmas": [],
+    "tr": "Senden ödünç aldığım kitabı yarın mutlaka geri getireceğim.",
+    "ru": "Завтра я обязательно верну книгу, которую взял у тебя на время."
+  },
+  {
+    "target": "öğrencilik",
+    "surface": "alabilmek",
+    "declared": "almak",
+    "analyzer_lemmas": [],
+    "tr": "Öğrencilik yıllarımda kitap alabilmek için akşamları bir lokantada çalışırdım.",
+    "ru": "В студенческие годы я по вечерам работал в ресторане, чтобы иметь возможность покупать книги."
+  },
+  {
+    "target": "öğrencilik",
+    "surface": "çalışırdım",
+    "declared": "çalışmak",
+    "analyzer_lemmas": [
+      "Çalışır"
+    ],
+    "tr": "Öğrencilik yıllarımda kitap alabilmek için akşamları bir lokantada çalışırdım.",
+    "ru": "В студенческие годы я по вечерам работал в ресторане, чтобы иметь возможность покупать книги."
+  },
+  {
+    "target": "öğüt",
+    "surface": "unutmaksızın",
+    "declared": "unutmak",
+    "analyzer_lemmas": [],
+    "tr": "Dedemin verdiği öğütleri unutmaksızın kendi yolumu bulmaya çalışıyorum.",
+    "ru": "Я стараюсь найти собственный путь, не забывая дедушкиных советов."
+  },
+  {
+    "target": "önemsenmek",
+    "surface": "önemsendikçe",
+    "declared": "önemsenmek",
+    "analyzer_lemmas": [
+      "önemsemek"
+    ],
+    "tr": "Çocukların soruları önemsendikçe derse katılımları artıyor.",
+    "ru": "Чем больше внимания уделяют вопросам детей, тем активнее они участвуют в уроке."
+  },
+  {
+    "target": "önlenmek",
+    "surface": "alınsaydı",
+    "declared": "almak",
+    "analyzer_lemmas": [
+      "alınmak"
+    ],
+    "tr": "Uyarılar dikkate alınsaydı bu kaza kolayca önlenebilirdi.",
+    "ru": "Если бы предупреждения приняли во внимание, эту аварию можно было бы легко предотвратить."
+  },
+  {
+    "target": "önlenmek",
+    "surface": "önlenebilirdi",
+    "declared": "önlenmek",
+    "analyzer_lemmas": [
+      "ön",
+      "önlemek"
+    ],
+    "tr": "Uyarılar dikkate alınsaydı bu kaza kolayca önlenebilirdi.",
+    "ru": "Если бы предупреждения приняли во внимание, эту аварию можно было бы легко предотвратить."
+  },
+  {
+    "target": "övünülmek",
+    "surface": "verilerek",
+    "declared": "vermek",
+    "analyzer_lemmas": [],
+    "tr": "Yıllarca emek verilerek kazanılan bu başarıyla elbette övünülür.",
+    "ru": "Таким успехом, достигнутым многолетними усилиями, конечно, можно гордиться."
+  },
+  {
+    "target": "övünülmek",
+    "surface": "övünülür",
+    "declared": "övünülmek",
+    "analyzer_lemmas": [
+      "övünmek"
+    ],
+    "tr": "Yıllarca emek verilerek kazanılan bu başarıyla elbette övünülür.",
+    "ru": "Таким успехом, достигнутым многолетними усилиями, конечно, можно гордиться."
+  },
+  {
+    "target": "öyle",
+    "surface": "zorlanıyorum",
+    "declared": "zorlanmak",
+    "analyzer_lemmas": [
+      "zor",
+      "zorlamak"
+    ],
+    "tr": "Öyle hızlı konuşuyorsun ki söylediklerini anlamakta zorlanıyorum.",
+    "ru": "Ты говоришь так быстро, что мне трудно понять твои слова."
+  },
+  {
+    "target": "öylece",
+    "surface": "girip",
+    "declared": "girmek",
+    "analyzer_lemmas": [],
+    "tr": "Yağmurun altında öylece durma, içeri girip üstünü değiştir.",
+    "ru": "Не стой так под дождём: зайди внутрь и переоденься."
+  },
+  {
+    "target": "öylece",
+    "surface": "değiştir",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek",
+      "değmek"
+    ],
+    "tr": "Yağmurun altında öylece durma, içeri girip üstünü değiştir.",
+    "ru": "Не стой так под дождём: зайди внутрь и переоденься."
+  },
+  {
+    "target": "öz",
+    "surface": "konuşmasının",
+    "declared": "konuşma",
+    "analyzer_lemmas": [
+      "konuşmak"
+    ],
+    "tr": "Yazar, konuşmasının özünü kısa bir cümleyle açıkladı.",
+    "ru": "Писатель изложил суть своего выступления одним коротким предложением."
+  },
+  {
+    "target": "özdeşleşmek",
+    "surface": "özdeşleştikçe",
+    "declared": "özdeşleşmek",
+    "analyzer_lemmas": [
+      "özdeş"
+    ],
+    "tr": "Okur romanın kahramanıyla özdeşleştikçe onun acısını daha iyi anlıyor.",
+    "ru": "Чем больше читатель отождествляет себя с героем романа, тем лучше понимает его боль."
+  },
+  {
+    "target": "özetlemek",
+    "surface": "okumaksızın",
+    "declared": "okumak",
+    "analyzer_lemmas": [],
+    "tr": "Öğrenci metni okumaksızın yalnızca başlığa bakarak özetlemeye çalıştı.",
+    "ru": "Ученик попытался кратко изложить текст, не прочитав его и посмотрев лишь на заголовок."
+  },
+  {
+    "target": "palto",
+    "surface": "çıkacağı",
+    "declared": "çıkmak",
+    "analyzer_lemmas": [
+      "çıkacak"
+    ],
+    "tr": "Dışarı çıkacağı zaman eski paltosunu giymek zorunda kaldı.",
+    "ru": "Когда он собрался выходить, ему пришлось надеть старое пальто."
+  },
+  {
+    "target": "paragraf",
+    "surface": "çıkarılınca",
+    "declared": "çıkarmak",
+    "analyzer_lemmas": [],
+    "tr": "Son paragraf çıkarılınca yazının anlamı oldukça değişti.",
+    "ru": "Когда последний абзац убрали, смысл текста значительно изменился."
+  },
+  {
+    "target": "parçalanmak",
+    "surface": "parçalanmış",
+    "declared": "parçalanmak",
+    "analyzer_lemmas": [
+      "parça",
+      "parçalamak"
+    ],
+    "tr": "Yere düşen eski vazo küçük parçalara parçalanmış.",
+    "ru": "Говорят, старая ваза, упавшая на пол, разбилась на мелкие части."
+  },
+  {
+    "target": "park",
+    "surface": "görülesi",
+    "declared": "görmek",
+    "analyzer_lemmas": [],
+    "tr": "Görülesi bir park olduğunu duyunca oraya gitmeye karar verdik.",
+    "ru": "Услышав, что этот парк стоит посмотреть, мы решили туда поехать."
+  },
+  {
+    "target": "patates",
+    "surface": "hazırlayıp",
+    "declared": "hazırlamak",
+    "analyzer_lemmas": [],
+    "tr": "Patatesler pişene kadar salatayı hazırlayıp sofrayı kuracağım.",
+    "ru": "Пока картофель не приготовится, я приготовлю салат и накрою на стол."
+  },
+  {
+    "target": "patlatmak",
+    "surface": "patlatırken",
+    "declared": "patlatmak",
+    "analyzer_lemmas": [
+      "patlamak"
+    ],
+    "tr": "Çocuk mutfakta mısır patlatırken ben salatayı hazırlıyordum.",
+    "ru": "Пока ребёнок готовил на кухне попкорн, я готовил салат."
+  },
+  {
+    "target": "paylaşma",
+    "surface": "alışkanlığı",
+    "declared": "alışkanlık",
+    "analyzer_lemmas": [
+      "alışkan"
+    ],
+    "tr": "Çocuklarda kitap paylaşma alışkanlığı geliştirmek her zaman kolay değil.",
+    "ru": "Развивать у детей привычку делиться книгами не всегда легко."
+  },
+  {
+    "target": "personel",
+    "surface": "açılmayacak",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "açmak"
+    ],
+    "tr": "Yeni personelin eğitimi tamamlanana kadar lokanta açılmayacak.",
+    "ru": "Ресторан не откроется, пока не завершится обучение нового персонала."
+  },
+  {
+    "target": "pilates",
+    "surface": "yapıyorum",
+    "declared": "yapmak",
+    "analyzer_lemmas": [],
+    "tr": "Doktorun önerdiği pilates hareketlerini her sabah evde yapıyorum.",
+    "ru": "Каждое утро дома я делаю упражнения пилатеса, рекомендованные врачом."
+  },
+  {
+    "target": "pilot",
+    "surface": "uçuşun",
+    "declared": "uçuş",
+    "analyzer_lemmas": [
+      "uçmak",
+      "uçuşmak"
+    ],
+    "tr": "Pilot bize uçuşun beklenenden kısa süreceğini söyledi.",
+    "ru": "Пилот сказал нам, что полёт продлится меньше, чем ожидалось."
+  },
+  {
+    "target": "piyano",
+    "surface": "değiştirilince",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Okuldaki piyano değiştirilince yeniden ders vermeye başlayacağım.",
+    "ru": "Когда пианино в школе заменят, я снова начну давать уроки."
+  },
+  {
+    "target": "piyasa",
+    "surface": "değiştiriyor",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Piyasa sürekli değiştiği için şirket de üretim planını değiştiriyor.",
+    "ru": "Поскольку рынок постоянно меняется, компания тоже меняет план производства."
+  },
+  {
+    "target": "planlı",
+    "surface": "bitirebilirdik",
+    "declared": "bitirmek",
+    "analyzer_lemmas": [],
+    "tr": "Daha planlı çalışsaydık işi geceye kadar bitirebilirdik.",
+    "ru": "Если бы мы работали организованнее, мы смогли бы закончить дело к ночи."
+  },
+  {
+    "target": "polis",
+    "surface": "bulunduğunu",
+    "declared": "bulmak",
+    "analyzer_lemmas": [
+      "bulunmak"
+    ],
+    "tr": "Polis kaybolan çocuğun nerede bulunduğunu ailesine bildirdi.",
+    "ru": "Полиция сообщила семье, где нашли пропавшего ребёнка."
+  },
+  {
+    "target": "portakal",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Portakal suyunu sıkınca kalan posayı hemen atma.",
+    "ru": "Выжав апельсиновый сок, не выбрасывай сразу оставшийся жмых."
+  },
+  {
+    "target": "program",
+    "surface": "değiştirilmezse",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Yarınki program değiştirilmezse sabah erkenden buluşacağız.",
+    "ru": "Если завтрашнюю программу не изменят, мы встретимся рано утром."
+  },
+  {
+    "target": "programlı",
+    "surface": "hazırlandığı",
+    "declared": "hazırlanmak",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlamak"
+    ],
+    "tr": "Sınava programlı bir şekilde hazırlandığı için hiç telaşlanmadı.",
+    "ru": "Поскольку он систематично готовился к экзамену, он совсем не волновался."
+  },
+  {
+    "target": "proje",
+    "surface": "tamamlandığında",
+    "declared": "tamamlamak",
+    "analyzer_lemmas": [
+      "tamam"
+    ],
+    "tr": "Proje tamamlandığında köydeki bütün evlere sıcak su ulaşacak.",
+    "ru": "Когда проект завершится, горячая вода поступит во все дома деревни."
+  },
+  {
+    "target": "protein",
+    "surface": "beslenmemi",
+    "declared": "beslenme",
+    "analyzer_lemmas": [
+      "beslemek"
+    ],
+    "tr": "Doktor yeterli protein almadığımı söyleyerek beslenmemi değiştirmemi önerdi.",
+    "ru": "Врач сказал, что я получаю недостаточно белка, и посоветовал изменить питание."
+  },
+  {
+    "target": "protein",
+    "surface": "değiştirmemi",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Doktor yeterli protein almadığımı söyleyerek beslenmemi değiştirmemi önerdi.",
+    "ru": "Врач сказал, что я получаю недостаточно белка, и посоветовал изменить питание."
+  },
+  {
+    "target": "psikolojik",
+    "surface": "alınmalı",
+    "declared": "almak",
+    "analyzer_lemmas": [
+      "alınmak"
+    ],
+    "tr": "Uzun süre yalnız kalmanın psikolojik etkileri mutlaka dikkate alınmalı.",
+    "ru": "Психологические последствия длительного одиночества обязательно нужно учитывать."
+  },
+  {
+    "target": "puan",
+    "surface": "alacaktın",
+    "declared": "almak",
+    "analyzer_lemmas": [],
+    "tr": "Son soruyu doğru cevaplasaydın on puan daha alacaktın.",
+    "ru": "Если бы ты правильно ответил на последний вопрос, ты получил бы ещё десять баллов."
+  },
+  {
+    "target": "rağmen",
+    "surface": "yorulmuş",
+    "declared": "yorulmak",
+    "analyzer_lemmas": [
+      "yormak"
+    ],
+    "tr": "Çok yorulmuş olmasına rağmen çocuklarla oynamaya devam etti.",
+    "ru": "Несмотря на сильную усталость, он продолжал играть с детьми."
+  },
+  {
+    "target": "realist",
+    "surface": "zorlanmazdık",
+    "declared": "zorlanmak",
+    "analyzer_lemmas": [
+      "zor",
+      "zorlamak"
+    ],
+    "tr": "Daha realist bir hedef seçseydik bu kadar zorlanmazdık.",
+    "ru": "Если бы мы выбрали более реалистичную цель, нам не было бы так трудно."
+  },
+  {
+    "target": "renk",
+    "surface": "değiştirmeden",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Duvarın rengini değiştirmeden önce perdeleri de düşünmeliyiz.",
+    "ru": "Прежде чем менять цвет стены, мы должны подумать и о шторах."
+  },
+  {
+    "target": "renk",
+    "surface": "düşünmeliyiz",
+    "declared": "düşünmek",
+    "analyzer_lemmas": [],
+    "tr": "Duvarın rengini değiştirmeden önce perdeleri de düşünmeliyiz.",
+    "ru": "Прежде чем менять цвет стены, мы должны подумать и о шторах."
+  },
+  {
+    "target": "resim",
+    "surface": "musun",
+    "declared": "mi",
+    "analyzer_lemmas": [
+      "Mu",
+      "mu"
+    ],
+    "tr": "Duvarda gördüğün resmi kimin yaptığını biliyor musun?",
+    "ru": "Ты знаешь, кто написал картину, которую ты видишь на стене?"
+  },
+  {
+    "target": "ressam",
+    "surface": "bitirinceye",
+    "declared": "bitirmek",
+    "analyzer_lemmas": [],
+    "tr": "Ressam tabloyu bitirinceye kadar kimsenin görmesini istemedi.",
+    "ru": "Художник не хотел, чтобы кто-нибудь видел картину до её завершения."
+  },
+  {
+    "target": "ritim",
+    "surface": "ritmi",
+    "declared": "ritim",
+    "analyzer_lemmas": [
+      "ritm"
+    ],
+    "tr": "Müziğin ritmi hızlandıkça dans edenler de daha hızlı hareket etti.",
+    "ru": "По мере ускорения ритма музыки танцующие тоже двигались быстрее."
+  },
+  {
+    "target": "rüzgâr",
+    "surface": "zorlaşıyordu",
+    "declared": "zorlaşmak",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Rüzgâr güçlendikçe pencereleri kapalı tutmak daha da zorlaşıyordu.",
+    "ru": "По мере усиления ветра держать окна закрытыми становилось всё труднее."
+  },
+  {
+    "target": "sabırsızlanmak",
+    "surface": "beklerken",
+    "declared": "beklemek",
+    "analyzer_lemmas": [
+      "Beklerken",
+      "bek"
+    ],
+    "tr": "Çocuklar tatilin başlamasını beklerken giderek daha çok sabırsızlanıyordu.",
+    "ru": "В ожидании начала каникул дети становились всё нетерпеливее."
+  },
+  {
+    "target": "saç",
+    "surface": "giyindi",
+    "declared": "giymek",
+    "analyzer_lemmas": [
+      "giyinmek"
+    ],
+    "tr": "Saçlarını yıkayıp tarandıktan sonra toplantı için giyindi.",
+    "ru": "Вымыв волосы и причесавшись, он оделся для собрания."
+  },
+  {
+    "target": "sadeleşmek",
+    "surface": "sadeleştikçe",
+    "declared": "sadeleşmek",
+    "analyzer_lemmas": [
+      "Sade",
+      "sade"
+    ],
+    "tr": "Metin sadeleştikçe yabancı öğrenciler konuyu daha kolay anlıyor.",
+    "ru": "По мере упрощения текста иностранные студенты легче понимают тему."
+  },
+  {
+    "target": "tekrar",
+    "surface": "okumaksızın",
+    "declared": "okumak",
+    "analyzer_lemmas": [],
+    "tr": "Anlamadığın bölümü tekrar okumaksızın soruları cevaplamaya çalışma.",
+    "ru": "Не пытайся отвечать на вопросы, не перечитав непонятую часть."
+  },
+  {
+    "target": "televizyon",
+    "surface": "hazırlanıyordum",
+    "declared": "hazırlanmak",
+    "analyzer_lemmas": [
+      "hazır",
+      "hazırlamak"
+    ],
+    "tr": "Babam televizyon seyrederken ben ertesi günün dersine hazırlanıyordum.",
+    "ru": "Пока отец смотрел телевизор, я готовился к уроку на следующий день."
+  },
+  {
+    "target": "tembellik",
+    "surface": "bitiremediğini",
+    "declared": "bitirmek",
+    "analyzer_lemmas": [],
+    "tr": "Tembellik yüzünden işi bitiremediğini nihayet kendisi de kabul etti.",
+    "ru": "В конце концов он и сам признал, что не смог закончить работу из-за лени."
+  },
+  {
+    "target": "tepe",
+    "surface": "ulaşır",
+    "declared": "ulaşmak",
+    "analyzer_lemmas": [
+      "U"
+    ],
+    "tr": "Tepeye ulaşır ulaşmaz aşağıdaki köyün fotoğrafını çektik.",
+    "ru": "Как только мы добрались до вершины холма, мы сфотографировали деревню внизу."
+  },
+  {
+    "target": "tepsi",
+    "surface": "çıkarılmış",
+    "declared": "çıkarmak",
+    "analyzer_lemmas": [],
+    "tr": "Fırından çıkarılmış tepsiyi çocuklardan uzak bir yere koydum.",
+    "ru": "Я поставил вынутый из духовки противень подальше от детей."
+  },
+  {
+    "target": "terk",
+    "surface": "edeceği",
+    "declared": "etmek",
+    "analyzer_lemmas": [],
+    "tr": "Evi terk edeceği sırada annesinin sesini duydu.",
+    "ru": "Когда он уже собирался покинуть дом, он услышал голос матери."
+  },
+  {
+    "target": "tersine",
+    "surface": "açıldı",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "Açıl",
+      "açmak"
+    ],
+    "tr": "Beklediğimizin tersine hava açıldı ve geziyi ertelemek zorunda kalmadık.",
+    "ru": "Вопреки нашим ожиданиям, погода прояснилась, и нам не пришлось откладывать поездку."
+  },
+  {
+    "target": "teslim",
+    "surface": "edilmeden",
+    "declared": "etmek",
+    "analyzer_lemmas": [],
+    "tr": "Evrak teslim edilmeden önce kimliğimi görevliye göstermek zorunda kaldım.",
+    "ru": "Перед передачей документов мне пришлось показать сотруднику удостоверение личности."
+  },
+  {
+    "target": "teslim",
+    "surface": "görevliye",
+    "declared": "görevli",
+    "analyzer_lemmas": [
+      "görev"
+    ],
+    "tr": "Evrak teslim edilmeden önce kimliğimi görevliye göstermek zorunda kaldım.",
+    "ru": "Перед передачей документов мне пришлось показать сотруднику удостоверение личности."
+  },
+  {
+    "target": "tespit",
+    "surface": "edilmesinin",
+    "declared": "etmek",
+    "analyzer_lemmas": [],
+    "tr": "Doktor, hastalığın erken tespit edilmesinin önemli olduğunu vurguladı.",
+    "ru": "Врач подчеркнул, что важно рано выявить болезнь."
+  },
+  {
+    "target": "teşhis",
+    "surface": "konuncaya",
+    "declared": "koymak",
+    "analyzer_lemmas": [
+      "konmak"
+    ],
+    "tr": "Kesin teşhis konuncaya kadar doktor yeni ilaç vermek istemedi.",
+    "ru": "Пока не поставили точный диагноз, врач не хотел назначать новое лекарство."
+  },
+  {
+    "target": "teyzecik",
+    "surface": "teyzeciğin",
+    "declared": "teyzecik",
+    "analyzer_lemmas": [
+      "teyze"
+    ],
+    "tr": "Yaşlı teyzeciğin ağır eşyalarını durağa kadar ben taşıdım.",
+    "ru": "Я сам донёс тяжёлые вещи пожилой тётушки до остановки."
+  },
+  {
+    "target": "tezgâh",
+    "surface": "konuşuyordu",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Çırak tezgâhın üstünü düzenlerken usta dışarıda bir müşteriyle konuşuyordu.",
+    "ru": "Пока подмастерье наводил порядок на рабочем столе, мастер снаружи разговаривал с клиентом."
+  },
+  {
+    "target": "titizlik",
+    "surface": "titizlikle",
+    "declared": "titizlik",
+    "analyzer_lemmas": [],
+    "tr": "Usta, kırılmış parçaları büyük bir titizlikle yeniden birleştirdi.",
+    "ru": "Мастер с большой тщательностью вновь соединил разбитые части."
+  },
+  {
+    "target": "titizlik",
+    "surface": "birleştirdi",
+    "declared": "birleştirmek",
+    "analyzer_lemmas": [
+      "bir",
+      "birleşmek"
+    ],
+    "tr": "Usta, kırılmış parçaları büyük bir titizlikle yeniden birleştirdi.",
+    "ru": "Мастер с большой тщательностью вновь соединил разбитые части."
+  },
+  {
+    "target": "toplamak",
+    "surface": "dökülmüş",
+    "declared": "dökülmek",
+    "analyzer_lemmas": [
+      "dökmek"
+    ],
+    "tr": "Bahçeye dökülmüş yaprakları toplamamı istedi, ben de hemen başladım.",
+    "ru": "Он попросил меня собрать опавшие в саду листья, и я сразу начал."
+  },
+  {
+    "target": "toplanmak",
+    "surface": "toplandı",
+    "declared": "toplanmak",
+    "analyzer_lemmas": [
+      "top",
+      "toplamak"
+    ],
+    "tr": "Toplantı başlamadan önce bütün çalışanlar büyük odada toplandı.",
+    "ru": "Перед началом совещания все сотрудники собрались в большой комнате."
+  },
+  {
+    "target": "toplu",
+    "surface": "birleştirilince",
+    "declared": "birleştirmek",
+    "analyzer_lemmas": [
+      "bir",
+      "birleşmek"
+    ],
+    "tr": "Toplu yemek için masalar birleştirilince herkes aynı yere oturabildi.",
+    "ru": "Когда столы соединили для общего обеда, все смогли сесть вместе."
+  },
+  {
+    "target": "torun",
+    "surface": "öpülesi",
+    "declared": "öpmek",
+    "analyzer_lemmas": [],
+    "tr": "Öpülesi küçük torununu görünce nine bütün yorgunluğunu unuttu.",
+    "ru": "При виде маленького внука, которого так и хочется расцеловать, бабушка забыла обо всей усталости."
+  },
+  {
+    "target": "torun",
+    "surface": "yorgunluğunu",
+    "declared": "yorgunluk",
+    "analyzer_lemmas": [
+      "yorgun"
+    ],
+    "tr": "Öpülesi küçük torununu görünce nine bütün yorgunluğunu unuttu.",
+    "ru": "При виде маленького внука, которого так и хочется расцеловать, бабушка забыла обо всей усталости."
+  },
+  {
+    "target": "tören",
+    "surface": "istendi",
+    "declared": "istemek",
+    "analyzer_lemmas": [
+      "is"
+    ],
+    "tr": "Tören süresince telefonların kapalı tutulması istendi.",
+    "ru": "На время церемонии попросили держать телефоны выключенными."
+  },
+  {
+    "target": "tren",
+    "surface": "edeceği",
+    "declared": "etmek",
+    "analyzer_lemmas": [],
+    "tr": "Tren hareket edeceği sırada unuttuğum kitabı bana getirdiler.",
+    "ru": "Мне принесли забытую мной книгу, когда поезд уже собирался тронуться."
+  },
+  {
+    "target": "tuhaflaşmak",
+    "surface": "tuhaflaşmaya",
+    "declared": "tuhaflaşmak",
+    "analyzer_lemmas": [
+      "tuhaf"
+    ],
+    "tr": "Konuşma ilerledikçe adamın davranışları giderek tuhaflaşmaya başladı.",
+    "ru": "По мере продолжения разговора поведение мужчины становилось всё более странным."
+  },
+  {
+    "target": "tüh",
+    "surface": "zorundayız",
+    "declared": "zorunda",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Tüh, son otobüsü de kaçırdık, şimdi eve yürümek zorundayız.",
+    "ru": "Эх, мы и на последний автобус опоздали, теперь придётся идти домой пешком."
+  },
+  {
+    "target": "tüm",
+    "surface": "incelenmeden",
+    "declared": "incelemek",
+    "analyzer_lemmas": [
+      "ince"
+    ],
+    "tr": "Tüm belgeler incelenmeden başvuru hiçbir şekilde kabul edilmeyecek.",
+    "ru": "Заявление ни в коем случае не примут, пока не проверят все документы."
+  },
+  {
+    "target": "Türkçe",
+    "surface": "konuşurken",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Türkçe konuşurken hatalarımı düşündükçe daha çok heyecanlanıyorum ve susuyorum.",
+    "ru": "Когда я говорю по-турецки, мысли о моих ошибках заставляют меня всё больше волноваться, и я замолкаю."
+  },
+  {
+    "target": "uğramak",
+    "surface": "dönerken",
+    "declared": "dönmek",
+    "analyzer_lemmas": [
+      "döner"
+    ],
+    "tr": "Eve dönerken dükkâna uğrayıp anneme iki ekmek aldım.",
+    "ru": "По дороге домой я зашёл в магазин и купил маме два хлеба."
+  },
+  {
+    "target": "umutsuzluk",
+    "surface": "umutsuzluğa",
+    "declared": "umutsuzluk",
+    "analyzer_lemmas": [
+      "Umut",
+      "umut"
+    ],
+    "tr": "İş aradığı sürece umutsuzluğa kapılmaması için arkadaşları onu destekledi.",
+    "ru": "Пока он искал работу, друзья поддерживали его, чтобы он не впал в отчаяние."
+  },
+  {
+    "target": "unutulmak",
+    "surface": "unutulan",
+    "declared": "unutulmak",
+    "analyzer_lemmas": [
+      "unutmak"
+    ],
+    "tr": "Evde unutulan belgeler getirilince toplantıya nihayet başlayabildik.",
+    "ru": "Когда принесли забытые дома документы, мы наконец смогли начать совещание."
+  },
+  {
+    "target": "uskumru",
+    "surface": "alındığını",
+    "declared": "almak",
+    "analyzer_lemmas": [
+      "alınmak"
+    ],
+    "tr": "Aşçı, uskumrunun bu sabah alındığını söyledi ama yine de kokusuna baktım.",
+    "ru": "Повар сказал, что скумбрию купили сегодня утром, но я всё равно проверил её запах."
+  },
+  {
+    "target": "usta",
+    "surface": "değiştirilmesinin",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek"
+    ],
+    "tr": "Usta, kapının değiştirilmesinin bir saat süreceğini bize söyledi.",
+    "ru": "Мастер сказал нам, что замена двери займёт один час."
+  },
+  {
+    "target": "uyarı",
+    "surface": "okumaksızın",
+    "declared": "okumak",
+    "analyzer_lemmas": [],
+    "tr": "Kapıdaki uyarıyı okumaksızın içeri giren adam görevli tarafından durduruldu.",
+    "ru": "Мужчину, вошедшего внутрь без прочтения предупреждения на двери, остановил сотрудник."
+  },
+  {
+    "target": "uyarı",
+    "surface": "giren",
+    "declared": "girmek",
+    "analyzer_lemmas": [],
+    "tr": "Kapıdaki uyarıyı okumaksızın içeri giren adam görevli tarafından durduruldu.",
+    "ru": "Мужчину, вошедшего внутрь без прочтения предупреждения на двери, остановил сотрудник."
+  },
+  {
+    "target": "uygulama",
+    "surface": "uygulamayı",
+    "declared": "uygulama",
+    "analyzer_lemmas": [
+      "uygulamak"
+    ],
+    "tr": "Bu uygulamayı telefona indirdikten sonra yabancı kelimeleri daha kolay öğrendim.",
+    "ru": "После скачивания этого приложения на телефон я стал легче учить иностранные слова."
+  },
+  {
+    "target": "uygulanmak",
+    "surface": "uygulanacak",
+    "declared": "uygulanmak",
+    "analyzer_lemmas": [
+      "Uygu",
+      "uygulamak"
+    ],
+    "tr": "Bu karar yarından itibaren bütün okullarda aynı şekilde uygulanacak.",
+    "ru": "С завтрашнего дня это решение будет одинаково применяться во всех школах."
+  },
+  {
+    "target": "uyku",
+    "surface": "bölünmesin",
+    "declared": "bölünmek",
+    "analyzer_lemmas": [
+      "bölmek"
+    ],
+    "tr": "Bebeğin uykusu bölünmesin diye misafirlerle bahçede sessizce konuştuk.",
+    "ru": "Чтобы не нарушить сон малыша, мы тихо разговаривали с гостями в саду."
+  },
+  {
+    "target": "uymak",
+    "surface": "çalışabilirsin",
+    "declared": "çalışmak",
+    "analyzer_lemmas": [],
+    "tr": "Kurallara uyduğun sürece bu odada istediğin kadar çalışabilirsin.",
+    "ru": "Пока ты соблюдаешь правила, можешь работать в этой комнате сколько хочешь."
+  },
+  {
+    "target": "uzak",
+    "surface": "gidiyor",
+    "declared": "gitmek",
+    "analyzer_lemmas": [],
+    "tr": "Okul evimize uzak olduğu için kardeşim her gün otobüsle gidiyor.",
+    "ru": "Поскольку школа далеко от нашего дома, мой брат каждый день ездит на автобусе."
+  },
+  {
+    "target": "uzaklaştırmak",
+    "surface": "uzaklaştırdı",
+    "declared": "uzaklaştırmak",
+    "analyzer_lemmas": [
+      "Uzak",
+      "uzak",
+      "uzaklaşmak"
+    ],
+    "tr": "Görevli, tehlikeyi fark edince çocukları eski duvardan uzaklaştırdı.",
+    "ru": "Заметив опасность, сотрудник отвёл детей подальше от старой стены."
+  },
+  {
+    "target": "uzun",
+    "surface": "konuşmaksızın",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Uzun seyahat boyunca yanımdaki adam hiç konuşmaksızın pencereden dışarı baktı.",
+    "ru": "Всю долгую поездку мужчина рядом со мной молча смотрел в окно."
+  },
+  {
+    "target": "ülke",
+    "surface": "girebiliyor",
+    "declared": "girmek",
+    "analyzer_lemmas": [],
+    "tr": "Bu ülkede yaşayan insanlar yıl boyunca denize girebiliyor.",
+    "ru": "Люди, живущие в этой стране, могут купаться в море круглый год."
+  },
+  {
+    "target": "ülkelerarası",
+    "surface": "uygulamaya",
+    "declared": "uygulama",
+    "analyzer_lemmas": [
+      "uygulamak"
+    ],
+    "tr": "Ülkelerarası anlaşma uygulamaya konmadan önce ayrıntıları halka açıklandı.",
+    "ru": "До введения межгосударственного соглашения в действие его подробности объяснили населению."
+  },
+  {
+    "target": "ülkelerarası",
+    "surface": "konmadan",
+    "declared": "koymak",
+    "analyzer_lemmas": [
+      "konmak"
+    ],
+    "tr": "Ülkelerarası anlaşma uygulamaya konmadan önce ayrıntıları halka açıklandı.",
+    "ru": "До введения межгосударственного соглашения в действие его подробности объяснили населению."
+  },
+  {
+    "target": "yerine",
+    "surface": "yapacağını",
+    "declared": "yapmak",
+    "analyzer_lemmas": [],
+    "tr": "Annem bugün çorba yerine sebze yemeği yapacağını söyledi.",
+    "ru": "Мама сказала, что сегодня приготовит овощное блюдо вместо супа."
+  },
+  {
+    "target": "yerleştirilmek",
+    "surface": "ulaşamayacağı",
+    "declared": "ulaşmak",
+    "analyzer_lemmas": [
+      "U"
+    ],
+    "tr": "Kırılmış tabaklar çocukların ulaşamayacağı yüksek bir masaya yerleştirildi.",
+    "ru": "Разбитые тарелки поместили на высокий стол, до которого дети не смогут добраться."
+  },
+  {
+    "target": "yerleştirilmek",
+    "surface": "yerleştirildi",
+    "declared": "yerleştirilmek",
+    "analyzer_lemmas": [
+      "yer",
+      "yerleşmek"
+    ],
+    "tr": "Kırılmış tabaklar çocukların ulaşamayacağı yüksek bir masaya yerleştirildi.",
+    "ru": "Разбитые тарелки поместили на высокий стол, до которого дети не смогут добраться."
+  },
+  {
+    "target": "yerleştirmek",
+    "surface": "yerleştirdi",
+    "declared": "yerleştirmek",
+    "analyzer_lemmas": [
+      "yer",
+      "yerleşmek"
+    ],
+    "tr": "Görevli belgeleri kontrol ettikten sonra bizi ön sıraya yerleştirdi.",
+    "ru": "Проверив документы, сотрудник посадил нас в первый ряд."
+  },
+  {
+    "target": "yeter",
+    "surface": "sormaksızın",
+    "declared": "sormak",
+    "analyzer_lemmas": [],
+    "tr": "Yeter artık, aynı soruyu sormaksızın beni sonuna kadar dinle!",
+    "ru": "Хватит уже, дослушай меня до конца, не задавая один и тот же вопрос!"
+  },
+  {
+    "target": "yetersizlik",
+    "surface": "yetersizliği",
+    "declared": "yetersizlik",
+    "analyzer_lemmas": [
+      "yeter",
+      "yetersiz"
+    ],
+    "tr": "Kaynak yetersizliği yüzünden araştırmanın tamamlanmadığını öğrendik.",
+    "ru": "Мы узнали, что исследование не завершили из-за нехватки ресурсов."
+  },
+  {
+    "target": "yetersizlik",
+    "surface": "tamamlanmadığını",
+    "declared": "tamamlamak",
+    "analyzer_lemmas": [
+      "tamam"
+    ],
+    "tr": "Kaynak yetersizliği yüzünden araştırmanın tamamlanmadığını öğrendik.",
+    "ru": "Мы узнали, что исследование не завершили из-за нехватки ресурсов."
+  },
+  {
+    "target": "yetiştirilmek",
+    "surface": "yetiştirilen",
+    "declared": "yetiştirilmek",
+    "analyzer_lemmas": [
+      "yetişmek"
+    ],
+    "tr": "Bu bahçede yetiştirilen sebzeler her sabah pazara gönderiliyor.",
+    "ru": "Овощи, выращиваемые в этом саду, каждое утро отправляют на рынок."
+  },
+  {
+    "target": "yetiştirmek",
+    "surface": "yetiştirebildiğini",
+    "declared": "yetiştirmek",
+    "analyzer_lemmas": [
+      "yetişmek"
+    ],
+    "tr": "Bahçıvan burada soğuk havada bile sebze yetiştirebildiğini söyledi.",
+    "ru": "Садовник сказал, что может выращивать здесь овощи даже в холодную погоду."
+  },
+  {
+    "target": "yıkmak",
+    "surface": "anlaşılan",
+    "declared": "anlamak",
+    "analyzer_lemmas": [
+      "an",
+      "anlaşmak",
+      "anlaşılan"
+    ],
+    "tr": "Belediye tehlikeli olduğu anlaşılan eski köprüyü dün yıktı.",
+    "ru": "Вчера муниципалитет снёс старый мост, который оказался опасным."
+  },
+  {
+    "target": "yıpratmak",
+    "surface": "tartışmalar",
+    "declared": "tartışma",
+    "analyzer_lemmas": [
+      "tartışmak"
+    ],
+    "tr": "Bitmez tartışmalar ikimizi de yıprattığı için bir süre görüşmedik.",
+    "ru": "Поскольку нескончаемые споры измотали нас обоих, мы некоторое время не встречались."
+  },
+  {
+    "target": "yırtılmak",
+    "surface": "yırtılmış",
+    "declared": "yırtılmak",
+    "analyzer_lemmas": [
+      "yırtmak"
+    ],
+    "tr": "Yırtılmış mektubu atmadan önce bütün parçalarını birleştirdi.",
+    "ru": "Прежде чем выбросить порванное письмо, он соединил все его части."
+  },
+  {
+    "target": "yırtılmak",
+    "surface": "birleştirdi",
+    "declared": "birleştirmek",
+    "analyzer_lemmas": [
+      "bir",
+      "birleşmek"
+    ],
+    "tr": "Yırtılmış mektubu atmadan önce bütün parçalarını birleştirdi.",
+    "ru": "Прежде чем выбросить порванное письмо, он соединил все его части."
+  },
+  {
+    "target": "yine",
+    "surface": "değiştirilen",
+    "declared": "değiştirmek",
+    "analyzer_lemmas": [
+      "değişmek",
+      "değiştiri"
+    ],
+    "tr": "Dün değiştirilen kapı bu sabah yine açılmadı.",
+    "ru": "Дверь, которую вчера заменили, сегодня утром снова не открылась."
+  },
+  {
+    "target": "yine",
+    "surface": "açılmadı",
+    "declared": "açılmak",
+    "analyzer_lemmas": [
+      "açmak"
+    ],
+    "tr": "Dün değiştirilen kapı bu sabah yine açılmadı.",
+    "ru": "Дверь, которую вчера заменили, сегодня утром снова не открылась."
+  },
+  {
+    "target": "yitiriş",
+    "surface": "yitirişi",
+    "declared": "yitiriş",
+    "analyzer_lemmas": [
+      "yitirmek"
+    ],
+    "tr": "Romanda kahramanın kendine güvenini yitirişi uzun bir mektupla anlatılıyor.",
+    "ru": "В романе потеря героем уверенности в себе описывается в длинном письме."
+  },
+  {
+    "target": "yitiriş",
+    "surface": "mektupla",
+    "declared": "mektup",
+    "analyzer_lemmas": [],
+    "tr": "Romanda kahramanın kendine güvenini yitirişi uzun bir mektupla anlatılıyor.",
+    "ru": "В романе потеря героем уверенности в себе описывается в длинном письме."
+  },
+  {
+    "target": "yoğun",
+    "surface": "güçlükle",
+    "declared": "güçlük",
+    "analyzer_lemmas": [
+      "güçlükle"
+    ],
+    "tr": "Yoğun kar yüzünden babam önündeki arabayı güçlükle görebiliyordu.",
+    "ru": "Из-за сильного снега папа с трудом видел машину перед собой."
+  },
+  {
+    "target": "yokluk",
+    "surface": "yokluğunda",
+    "declared": "yokluk",
+    "analyzer_lemmas": [
+      "yok"
+    ],
+    "tr": "Öğretmenin yokluğunda sınıfın kapısı bir saat boyunca kapalı kaldı.",
+    "ru": "В отсутствие учителя дверь класса оставалась закрытой в течение часа."
+  },
+  {
+    "target": "yorgunluk",
+    "surface": "yorgunluktan",
+    "declared": "yorgunluk",
+    "analyzer_lemmas": [
+      "yorgun"
+    ],
+    "tr": "Yorgunluktan kitabı elinde tutamıyordu ama okumayı bırakmıyordu.",
+    "ru": "От усталости он не мог держать книгу в руках, но не прекращал чтения."
+  },
+  {
+    "target": "yorgunluk",
+    "surface": "tutamıyordu",
+    "declared": "tutmak",
+    "analyzer_lemmas": [],
+    "tr": "Yorgunluktan kitabı elinde tutamıyordu ama okumayı bırakmıyordu.",
+    "ru": "От усталости он не мог держать книгу в руках, но не прекращал чтения."
+  },
+  {
+    "target": "yorulmak",
+    "surface": "yoruldukça",
+    "declared": "yorulmak",
+    "analyzer_lemmas": [
+      "yormak"
+    ],
+    "tr": "Çocuklar yoruldukça daha yavaş yürümeye başladılar ve sonunda durdular.",
+    "ru": "По мере того как дети уставали, они шли всё медленнее и в конце концов остановились."
+  },
+  {
+    "target": "yönelik",
+    "surface": "düşünüyorum",
+    "declared": "düşünmek",
+    "analyzer_lemmas": [],
+    "tr": "Çocuklara yönelik bu kitapta savaş resimleri bulunmaması gerektiğini düşünüyorum.",
+    "ru": "Я думаю, что в этой книге для детей не должно быть изображений войны."
+  },
+  {
+    "target": "yönerge",
+    "surface": "okumaksızın",
+    "declared": "okumak",
+    "analyzer_lemmas": [],
+    "tr": "Yönergeyi dikkatle okumaksızın bilgisayarı kullanınca bütün kayıtları kaybettim.",
+    "ru": "Воспользовавшись компьютером без внимательного чтения инструкции, я потерял все записи."
+  },
+  {
+    "target": "yönetim",
+    "surface": "dinleniyor",
+    "declared": "dinlemek",
+    "analyzer_lemmas": [
+      "din",
+      "dinlenmek"
+    ],
+    "tr": "Yönetim değiştiği zamandan itibaren işçilerin önerileri daha dikkatli dinleniyor.",
+    "ru": "С тех пор как сменилось руководство, предложения рабочих выслушивают внимательнее."
+  },
+  {
+    "target": "yönetmen",
+    "surface": "konuşmaksızın",
+    "declared": "konuşmak",
+    "analyzer_lemmas": [],
+    "tr": "Yönetmen çocukların aynı oyunu konuşmaksızın yeniden oynamasını istedi.",
+    "ru": "Режиссёр попросил детей ещё раз сыграть ту же пьесу без слов."
+  },
+  {
+    "target": "yönlendirmek",
+    "surface": "yönlendirdi",
+    "declared": "yönlendirmek",
+    "analyzer_lemmas": [
+      "yön",
+      "yönlenmek"
+    ],
+    "tr": "Görevli yabancı konukları yemek yiyebilecekleri küçük bir lokantaya yönlendirdi.",
+    "ru": "Сотрудник направил иностранных гостей в маленький ресторан, где они могли поесть."
+  },
+  {
+    "target": "yönlü",
+    "surface": "edebilirsiniz",
+    "declared": "etmek",
+    "analyzer_lemmas": [],
+    "tr": "Çift yönlü bu yolda arabaları yalnızca sağ tarafta park edebilirsiniz.",
+    "ru": "На этой дороге с двусторонним движением можно парковать машины только справа."
+  },
+  {
+    "target": "yöresel",
+    "surface": "görülesi",
+    "declared": "görmek",
+    "analyzer_lemmas": [],
+    "tr": "Köyde görülesi eski evler ve tadılacak yöresel yemekler var.",
+    "ru": "В деревне есть старые дома, которые стоит посмотреть, и местные блюда, которые стоит попробовать."
+  },
+  {
+    "target": "yumuşamak",
+    "surface": "bekletilince",
+    "declared": "bekletmek",
+    "analyzer_lemmas": [
+      "beklemek"
+    ],
+    "tr": "Kuru ekmek suda biraz bekletilince yumuşadı ve kolayca bölündü.",
+    "ru": "Когда сухой хлеб немного подержали в воде, он размягчился и легко разделился на части."
+  },
+  {
+    "target": "yurt",
+    "surface": "kalan",
+    "declared": "kalmak",
+    "analyzer_lemmas": [
+      "Kalan",
+      "kala"
+    ],
+    "tr": "Yurtta kalan öğrenciler mutfağın gece kapatılacağını öğrendiler.",
+    "ru": "Студенты, живущие в общежитии, узнали, что ночью кухню закроют."
+  },
+  {
+    "target": "yüklenmek",
+    "surface": "yüklenirken",
+    "declared": "yüklenmek",
+    "analyzer_lemmas": [
+      "yük",
+      "yüklemek"
+    ],
+    "tr": "Program yüklenirken bağlantı kesilince aynı işlemi tekrar yapmak zorunda kaldım.",
+    "ru": "Когда во время загрузки программы оборвалось соединение, мне пришлось повторить ту же операцию."
+  },
+  {
+    "target": "yüklenmek",
+    "surface": "kesilince",
+    "declared": "kesilmek",
+    "analyzer_lemmas": [
+      "kesmek"
+    ],
+    "tr": "Program yüklenirken bağlantı kesilince aynı işlemi tekrar yapmak zorunda kaldım.",
+    "ru": "Когда во время загрузки программы оборвалось соединение, мне пришлось повторить ту же операцию."
+  },
+  {
+    "target": "yüzmek",
+    "surface": "yüzerken",
+    "declared": "yüzmek",
+    "analyzer_lemmas": [
+      "yüzer"
+    ],
+    "tr": "Denizde yüzerken sahilden ne kadar uzaklaştığımı fark etmemişim.",
+    "ru": "Плавая в море, я, оказывается, не заметил, как далеко отплыл от берега."
+  },
+  {
+    "target": "yüzük",
+    "surface": "bulunca",
+    "declared": "bulmak",
+    "analyzer_lemmas": [
+      "bul",
+      "bulunç"
+    ],
+    "tr": "Kaybettiği yüzüğü bulunca sevinçten ne söyleyeceğini bilemedi.",
+    "ru": "Найдя потерянное кольцо, он от радости не знал, что сказать."
+  },
+  {
+    "target": "yüzük",
+    "surface": "söyleyeceğini",
+    "declared": "söylemek",
+    "analyzer_lemmas": [],
+    "tr": "Kaybettiği yüzüğü bulunca sevinçten ne söyleyeceğini bilemedi.",
+    "ru": "Найдя потерянное кольцо, он от радости не знал, что сказать."
+  },
+  {
+    "target": "zarar",
+    "surface": "kalacak",
+    "declared": "kalmak",
+    "analyzer_lemmas": [],
+    "tr": "Rüzgârın verdiği zarar belirlenene kadar okul kapalı kalacak.",
+    "ru": "Школа останется закрытой, пока не установят ущерб от ветра."
+  },
+  {
+    "target": "zayıflatmak",
+    "surface": "zayıflatmıştı",
+    "declared": "zayıflatmak",
+    "analyzer_lemmas": [
+      "zayıflamak"
+    ],
+    "tr": "Uzun süren hastalık onu zayıflatmıştı ama kendine güvenini azaltmamıştı.",
+    "ru": "Долгая болезнь ослабила его, но не уменьшила его уверенности в себе."
+  },
+  {
+    "target": "zeval",
+    "surface": "çalışıyoruz",
+    "declared": "çalışmak",
+    "analyzer_lemmas": [],
+    "tr": "Bu güzel köye zeval gelmesin diye hepimiz ormanı korumaya çalışıyoruz.",
+    "ru": "Чтобы с этой красивой деревней не случилось беды, мы все стараемся защищать лес."
+  },
+  {
+    "target": "zıt",
+    "surface": "dinlerler",
+    "declared": "dinlemek",
+    "analyzer_lemmas": [],
+    "tr": "İki kardeş zıt görüşlere sahip olsalar da birbirlerini dikkatle dinlerler.",
+    "ru": "Хотя у двух братьев противоположные взгляды, они внимательно слушают друг друга."
+  },
+  {
+    "target": "zirve",
+    "surface": "ulaşana",
+    "declared": "ulaşmak",
+    "analyzer_lemmas": [
+      "U"
+    ],
+    "tr": "Dağın zirvesine ulaşana kadar kimse geri dönmekten söz etmedi.",
+    "ru": "Пока мы не достигли вершины горы, никто не заговаривал о возвращении."
+  },
+  {
+    "target": "zor",
+    "surface": "verirken",
+    "declared": "vermek",
+    "analyzer_lemmas": [],
+    "tr": "Bu zor kararı verirken kimseye danışmadığım için şimdi üzülüyorum.",
+    "ru": "Теперь я огорчаюсь из-за того, что ни с кем не посоветовался, принимая это трудное решение."
+  },
+  {
+    "target": "zorlanmak",
+    "surface": "zorlanırsan",
+    "declared": "zorlanmak",
+    "analyzer_lemmas": [
+      "zor",
+      "zorlamak"
+    ],
+    "tr": "Yeni programı kullanırken zorlanırsan yanındaki görevliye sorabilirsin.",
+    "ru": "Если при использовании новой программы у тебя возникнут трудности, можешь спросить сотрудника рядом."
+  },
+  {
+    "target": "zorlanmak",
+    "surface": "görevliye",
+    "declared": "görevli",
+    "analyzer_lemmas": [
+      "görev"
+    ],
+    "tr": "Yeni programı kullanırken zorlanırsan yanındaki görevliye sorabilirsin.",
+    "ru": "Если при использовании новой программы у тебя возникнут трудности, можешь спросить сотрудника рядом."
+  },
+  {
+    "target": "zorlaşmak",
+    "surface": "zorlaşıyor",
+    "declared": "zorlaşmak",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Kar yağdıkça seyahat zorlaşıyor ve babam daha sık duruyordu.",
+    "ru": "По мере того как шёл снег, поездка становилась труднее, а папа останавливался всё чаще."
+  },
+  {
+    "target": "zorlaştırmak",
+    "surface": "zorlaştırdığı",
+    "declared": "zorlaştırmak",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Sürekli değişen kurallar işimizi zorlaştırdığı için yeni bir açıklama istedik.",
+    "ru": "Поскольку постоянно меняющиеся правила усложняли нашу работу, мы попросили новое объяснение."
+  },
+  {
+    "target": "zorluk",
+    "surface": "zorluklara",
+    "declared": "zorluk",
+    "analyzer_lemmas": [
+      "zor"
+    ],
+    "tr": "Bütün zorluklara rağmen projeyi zamanında bitirdiğimiz için gurur duyuyoruz.",
+    "ru": "Мы гордимся тем, что, несмотря на все трудности, завершили проект вовремя."
+  },
+  {
+    "target": "zorunda",
+    "surface": "kaçırınca",
+    "declared": "kaçırmak",
+    "analyzer_lemmas": [],
+    "tr": "Son otobüsü kaçırınca geceyi otogarda geçirmek zorunda kaldık.",
+    "ru": "Пропустив последний автобус, мы были вынуждены провести ночь на автовокзале."
+  }
+]

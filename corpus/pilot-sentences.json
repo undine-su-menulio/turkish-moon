@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "w5c34cd5554d4a727",
+    "target": "öğretmen",
+    "tr": "Öğretmen yarın okulda olacağını söyledi.",
+    "ru": "Учитель сказал, что завтра будет в школе.",
+    "grammar": "dolaylı anlatım",
+    "note": "ol-acak-ı-nı → olacağını: будущее содержание косвенной речи; подлежащее придаточного совпадает с учителем.",
+    "tokens": [
+      {
+        "text": "Öğretmen",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "yarın",
+        "lemma": "yarın"
+      },
+      {
+        "text": "okulda",
+        "lemma": "okul"
+      },
+      {
+        "text": "olacağını",
+        "lemma": "olmak"
+      },
+      {
+        "text": "söyledi.",
+        "lemma": "söylemek"
+      }
+    ]
+  },
+  {
+    "id": "w19f80bddfbbf2000",
+    "target": "öğrenci",
+    "tr": "Öğrenci bu kitabı okuduğunu söyledi.",
+    "ru": "Ученик сказал, что прочитал эту книгу.",
+    "grammar": "dolaylı anlatım",
+    "note": "oku-duğ-u-nu: -DIK + притяжательный показатель 3-го лица + винительный падеж.",
+    "tokens": [
+      {
+        "text": "Öğrenci",
+        "lemma": "öğrenci"
+      },
+      {
+        "text": "bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "kitabı",
+        "lemma": "kitap"
+      },
+      {
+        "text": "okuduğunu",
+        "lemma": "okumak"
+      },
+      {
+        "text": "söyledi.",
+        "lemma": "söylemek"
+      }
+    ]
+  },
+  {
+    "id": "wca4f9766b3e8c017",
+    "target": "arkadaş",
+    "tr": "Arkadaşım bana ne zaman geleceğimi sordu.",
+    "ru": "Мой друг спросил меня, когда я приду.",
+    "grammar": "dolaylı anlatım · soru",
+    "note": "gel-eceğ-im-i: косвенный вопрос с ne zaman; лицо придаточного — я.",
+    "tokens": [
+      {
+        "text": "Arkadaşım",
+        "lemma": "arkadaş"
+      },
+      {
+        "text": "bana",
+        "lemma": "ben"
+      },
+      {
+        "text": "ne",
+        "lemma": "ne"
+      },
+      {
+        "text": "zaman",
+        "lemma": "zaman"
+      },
+      {
+        "text": "geleceğimi",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "sordu.",
+        "lemma": "sormak"
+      }
+    ]
+  },
+  {
+    "id": "wfbcb60766788325e",
+    "target": "komşu",
+    "tr": "Komşum bana kapıyı açmamı söyledi.",
+    "ru": "Мой сосед велел мне открыть дверь.",
+    "grammar": "dolaylı anlatım · emir",
+    "note": "aç-ma-m-ı: передача побуждения через -mA с притяжательным показателем и винительным падежом.",
+    "tokens": [
+      {
+        "text": "Komşum",
+        "lemma": "komşu"
+      },
+      {
+        "text": "bana",
+        "lemma": "ben"
+      },
+      {
+        "text": "kapıyı",
+        "lemma": "kapı"
+      },
+      {
+        "text": "açmamı",
+        "lemma": "açmak"
+      },
+      {
+        "text": "söyledi.",
+        "lemma": "söylemek"
+      }
+    ]
+  },
+  {
+    "id": "w90b8de4051f02b7a",
+    "target": "anne",
+    "tr": "Annem bana yemek yiyip yemediğimi sordu.",
+    "ru": "Мама спросила меня, поел ли я.",
+    "grammar": "dolaylı anlatım · soru",
+    "note": "yiyip yemediğimi: косвенный вопрос «да или нет»; утвердительная форма на -(y)Ip и отрицательная на -DIK.",
+    "tokens": [
+      {
+        "text": "Annem",
+        "lemma": "anne"
+      },
+      {
+        "text": "bana",
+        "lemma": "ben"
+      },
+      {
+        "text": "yemek",
+        "lemma": "yemek"
+      },
+      {
+        "text": "yiyip",
+        "lemma": "yemek"
+      },
+      {
+        "text": "yemediğimi",
+        "lemma": "yemek"
+      },
+      {
+        "text": "sordu.",
+        "lemma": "sormak"
+      }
+    ]
+  },
+  {
+    "id": "we75a6cd43a16c2f3",
+    "target": "baba",
+    "tr": "Babam evde kalmamı istedi.",
+    "ru": "Папа хотел, чтобы я остался дома.",
+    "grammar": "dolaylı anlatım · istek",
+    "note": "kal-ma-m-ı istedi: желаемое действие другого лица оформлено через -mA.",
+    "tokens": [
+      {
+        "text": "Babam",
+        "lemma": "baba"
+      },
+      {
+        "text": "evde",
+        "lemma": "ev"
+      },
+      {
+        "text": "kalmamı",
+        "lemma": "kalmak"
+      },
+      {
+        "text": "istedi.",
+        "lemma": "istemek"
+      }
+    ]
+  },
+  {
+    "id": "wf62775648a613bc9",
+    "target": "doktor",
+    "tr": "Doktor bana daha çok su içmemi söyledi.",
+    "ru": "Врач сказал мне пить больше воды.",
+    "grammar": "dolaylı anlatım · emir",
+    "note": "iç-me-m-i söyledi: передача рекомендации; -me здесь отглагольное имя, не отрицание.",
+    "tokens": [
+      {
+        "text": "Doktor",
+        "lemma": "doktor"
+      },
+      {
+        "text": "bana",
+        "lemma": "ben"
+      },
+      {
+        "text": "daha",
+        "lemma": "daha"
+      },
+      {
+        "text": "çok",
+        "lemma": "çok"
+      },
+      {
+        "text": "su",
+        "lemma": "su"
+      },
+      {
+        "text": "içmemi",
+        "lemma": "içmek"
+      },
+      {
+        "text": "söyledi.",
+        "lemma": "söylemek"
+      }
+    ]
+  },
+  {
+    "id": "wb513bb817ef5d4ec",
+    "target": "hasta",
+    "tr": "Hasta iyi olduğunu söyledi.",
+    "ru": "Больной сказал, что чувствует себя хорошо.",
+    "grammar": "dolaylı anlatım · isim",
+    "note": "iyi olduğunu: именная часть сказуемого в косвенной речи оформляется с olmak.",
+    "tokens": [
+      {
+        "text": "Hasta",
+        "lemma": "hasta"
+      },
+      {
+        "text": "iyi",
+        "lemma": "iyi"
+      },
+      {
+        "text": "olduğunu",
+        "lemma": "olmak"
+      },
+      {
+        "text": "söyledi.",
+        "lemma": "söylemek"
+      }
+    ]
+  },
+  {
+    "id": "w4b635fc0b2aac698",
+    "target": "toplantı",
+    "tr": "Öğretmen toplantının ne zaman başlayacağını sordu.",
+    "ru": "Учитель спросил, когда начнётся собрание.",
+    "grammar": "dolaylı anlatım · soru",
+    "note": "toplantı-nın ... başlay-acağ-ı-nı: подлежащее придаточного в родительном падеже.",
+    "tokens": [
+      {
+        "text": "Öğretmen",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "toplantının",
+        "lemma": "toplantı"
+      },
+      {
+        "text": "ne",
+        "lemma": "ne"
+      },
+      {
+        "text": "zaman",
+        "lemma": "zaman"
+      },
+      {
+        "text": "başlayacağını",
+        "lemma": "başlamak"
+      },
+      {
+        "text": "sordu.",
+        "lemma": "sormak"
+      }
+    ]
+  },
+  {
+    "id": "w122d8a1f028b8dd7",
+    "target": "başvuru",
+    "tr": "Arkadaşım başvurunun hazır olduğunu söyledi.",
+    "ru": "Мой друг сказал, что заявление готово.",
+    "grammar": "dolaylı anlatım · isim",
+    "note": "başvuru-nun hazır ol-duğ-u-nu: родительный падеж и притяжательный показатель согласуют придаточное.",
+    "tokens": [
+      {
+        "text": "Arkadaşım",
+        "lemma": "arkadaş"
+      },
+      {
+        "text": "başvurunun",
+        "lemma": "başvuru"
+      },
+      {
+        "text": "hazır",
+        "lemma": "hazır"
+      },
+      {
+        "text": "olduğunu",
+        "lemma": "olmak"
+      },
+      {
+        "text": "söyledi.",
+        "lemma": "söylemek"
+      }
+    ]
+  },
+  {
+    "id": "w556145842d92a754",
+    "target": "yıkanmak",
+    "tr": "Çocuk yıkandıktan sonra uyudu.",
+    "ru": "Ребёнок помылся, а затем уснул.",
+    "grammar": "dönüşlü çatı · -DIktAn sonra",
+    "note": "yıka-n-mak: действие направлено на самого ребёнка; yıkan-dık-tan sonra — после того как помылся.",
+    "tokens": [
+      {
+        "text": "Çocuk",
+        "lemma": "çocuk"
+      },
+      {
+        "text": "yıkandıktan",
+        "lemma": "yıkanmak"
+      },
+      {
+        "text": "sonra",
+        "lemma": "sonra"
+      },
+      {
+        "text": "uyudu.",
+        "lemma": "uyumak"
+      }
+    ]
+  },
+  {
+    "id": "w8066cfba4bdb10ae",
+    "target": "hazırlanmak",
+    "tr": "Toplantı başlamadan önce hazırlandım.",
+    "ru": "Я подготовился до начала собрания.",
+    "grammar": "dönüşlü çatı · -mAdAn önce",
+    "note": "hazırla-n-dım: подготовился сам; başla-madan önce — до начала действия.",
+    "tokens": [
+      {
+        "text": "Toplantı",
+        "lemma": "toplantı"
+      },
+      {
+        "text": "başlamadan",
+        "lemma": "başlamak"
+      },
+      {
+        "text": "önce",
+        "lemma": "önce"
+      },
+      {
+        "text": "hazırlandım.",
+        "lemma": "hazırlanmak"
+      }
+    ]
+  },
+  {
+    "id": "w51136079c478346b",
+    "target": "çocuk",
+    "tr": "Çocuk annesi gelmeden önce giyindi.",
+    "ru": "Ребёнок оделся до прихода мамы.",
+    "grammar": "dönüşlü çatı · -mAdAn önce",
+    "note": "giy-in-di: оделся сам; gel-meden önce — до прихода. Исходный словарный глагол — giymek.",
+    "tokens": [
+      {
+        "text": "Çocuk",
+        "lemma": "çocuk"
+      },
+      {
+        "text": "annesi",
+        "lemma": "anne"
+      },
+      {
+        "text": "gelmeden",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "önce",
+        "lemma": "önce"
+      },
+      {
+        "text": "giyindi.",
+        "lemma": "giymek"
+      }
+    ]
+  },
+  {
+    "id": "wd06c029d33a72e49",
+    "target": "sabah",
+    "tr": "Her sabah yıkandıktan sonra giyinirim.",
+    "ru": "Каждое утро я моюсь, а затем одеваюсь.",
+    "grammar": "dönüşlü çatı · -DIktAn sonra",
+    "note": "yıkanmak и giy-in-mek имеют возвратное значение; -(I)r передаёт привычное действие.",
+    "tokens": [
+      {
+        "text": "Her",
+        "lemma": "her"
+      },
+      {
+        "text": "sabah",
+        "lemma": "sabah"
+      },
+      {
+        "text": "yıkandıktan",
+        "lemma": "yıkanmak"
+      },
+      {
+        "text": "sonra",
+        "lemma": "sonra"
+      },
+      {
+        "text": "giyinirim.",
+        "lemma": "giymek"
+      }
+    ]
+  },
+  {
+    "id": "w6f3c734db73d5b12",
+    "target": "kapı",
+    "tr": "Toplantı başlayınca kapı açıldı.",
+    "ru": "Когда собрание началось, дверь открыли.",
+    "grammar": "edilgen çatı · -(y)IncA",
+    "note": "aç-ıl-dı: деятель не назван; в данном контексте форма трактуется как пассив, хотя сама по себе допускает «открылась».",
+    "tokens": [
+      {
+        "text": "Toplantı",
+        "lemma": "toplantı"
+      },
+      {
+        "text": "başlayınca",
+        "lemma": "başlamak"
+      },
+      {
+        "text": "kapı",
+        "lemma": "kapı"
+      },
+      {
+        "text": "açıldı.",
+        "lemma": "açmak"
+      }
+    ]
+  },
+  {
+    "id": "w7c48fc14d44386ee",
+    "target": "mektup",
+    "tr": "Mektup yazıldıktan sonra gönderildi.",
+    "ru": "После того как письмо написали, его отправили.",
+    "grammar": "edilgen çatı · -DIktAn sonra",
+    "note": "yaz-ıl-dıktan и gönder-il-di: два пассивных действия; sonra задаёт их последовательность.",
+    "tokens": [
+      {
+        "text": "Mektup",
+        "lemma": "mektup"
+      },
+      {
+        "text": "yazıldıktan",
+        "lemma": "yazmak"
+      },
+      {
+        "text": "sonra",
+        "lemma": "sonra"
+      },
+      {
+        "text": "gönderildi.",
+        "lemma": "göndermek"
+      }
+    ]
+  },
+  {
+    "id": "w51bcb4799af84421",
+    "target": "çorba",
+    "tr": "Çorba pişirilirken sofra hazırlandı.",
+    "ru": "Пока варили суп, накрыли на стол.",
+    "grammar": "edilgen çatı · -(I)rken",
+    "note": "pişir-il-ir-ken: пассив + одновременность; hazırla-n-dı — пассив при подлежащем sofra.",
+    "tokens": [
+      {
+        "text": "Çorba",
+        "lemma": "çorba"
+      },
+      {
+        "text": "pişirilirken",
+        "lemma": "pişirmek"
+      },
+      {
+        "text": "sofra",
+        "lemma": "sofra"
+      },
+      {
+        "text": "hazırlandı.",
+        "lemma": "hazırlamak"
+      }
+    ]
+  },
+  {
+    "id": "w93f612d096fa3ff8",
+    "target": "yemek",
+    "tr": "Misafirler gelmeden önce yemek yapıldı.",
+    "ru": "Еду приготовили до прихода гостей.",
+    "grammar": "edilgen çatı · -mAdAn önce",
+    "note": "yap-ıl-dı: пассив; gel-meden önce — до того как пришли.",
+    "tokens": [
+      {
+        "text": "Misafirler",
+        "lemma": "misafir"
+      },
+      {
+        "text": "gelmeden",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "önce",
+        "lemma": "önce"
+      },
+      {
+        "text": "yemek",
+        "lemma": "yemek"
+      },
+      {
+        "text": "yapıldı.",
+        "lemma": "yapmak"
+      }
+    ]
+  },
+  {
+    "id": "we2c462e3e1f260a9",
+    "target": "kitap",
+    "tr": "Bu kitap okunmadan geri verilmez.",
+    "ru": "Эту книгу не возвращают, не прочитав.",
+    "grammar": "edilgen çatı · -mAdAn",
+    "note": "oku-n-madan: отрицательное деепричастие пассива; ver-il-mez — отрицательная форма широкого времени пассива.",
+    "tokens": [
+      {
+        "text": "Bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "kitap",
+        "lemma": "kitap"
+      },
+      {
+        "text": "okunmadan",
+        "lemma": "okumak"
+      },
+      {
+        "text": "geri",
+        "lemma": "geri"
+      },
+      {
+        "text": "verilmez.",
+        "lemma": "vermek"
+      }
+    ]
+  },
+  {
+    "id": "waa6756800e5b3659",
+    "target": "haber",
+    "tr": "Toplantı biter bitmez bu haber verildi.",
+    "ru": "Эту новость сообщили сразу после окончания собрания.",
+    "grammar": "edilgen çatı · -Ar … -mAz",
+    "note": "biter bitmez — как только закончится/закончилось; ver-il-di — пассив.",
+    "tokens": [
+      {
+        "text": "Toplantı",
+        "lemma": "toplantı"
+      },
+      {
+        "text": "biter",
+        "lemma": "bitmek"
+      },
+      {
+        "text": "bitmez",
+        "lemma": "bitmek"
+      },
+      {
+        "text": "bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "haber",
+        "lemma": "haber"
+      },
+      {
+        "text": "verildi.",
+        "lemma": "vermek"
+      }
+    ]
+  },
+  {
+    "id": "wcad52fb4601920a9",
+    "target": "kırmak",
+    "tr": "Kırılmış yüzüğü görünce üzüldüm.",
+    "ru": "Я расстроился, когда увидел сломанное кольцо.",
+    "grammar": "-mIş sıfat-fiili · -(y)IncA",
+    "note": "kır-ıl-mış yüzük: причастие описывает результат завершённого действия, а не слух о прошлом.",
+    "tokens": [
+      {
+        "text": "Kırılmış",
+        "lemma": "kırmak"
+      },
+      {
+        "text": "yüzüğü",
+        "lemma": "yüzük"
+      },
+      {
+        "text": "görünce",
+        "lemma": "görmek"
+      },
+      {
+        "text": "üzüldüm.",
+        "lemma": "üzülmek"
+      }
+    ]
+  },
+  {
+    "id": "w425b134263a2256d",
+    "target": "pişirmek",
+    "tr": "Pişirilmiş yemek masaya getirildi.",
+    "ru": "Приготовленную еду принесли на стол.",
+    "grammar": "-mIş sıfat-fiili · edilgen çatı",
+    "note": "pişir-il-miş yemek: пассивное причастие от pişirmek; getir-il-di — пассив.",
+    "tokens": [
+      {
+        "text": "Pişirilmiş",
+        "lemma": "pişirmek"
+      },
+      {
+        "text": "yemek",
+        "lemma": "yemek"
+      },
+      {
+        "text": "masaya",
+        "lemma": "masa"
+      },
+      {
+        "text": "getirildi.",
+        "lemma": "getirmek"
+      }
+    ]
+  },
+  {
+    "id": "w02e7409df995bcac",
+    "target": "yazmak",
+    "tr": "Yazılmış mektubu okumadan evden çıktım.",
+    "ru": "Я вышел из дома, не прочитав написанное письмо.",
+    "grammar": "-mIş sıfat-fiili · -mAdAn",
+    "note": "yaz-ıl-mış mektup: пассивное причастие с -mış; oku-madan — без совершения действия.",
+    "tokens": [
+      {
+        "text": "Yazılmış",
+        "lemma": "yazmak"
+      },
+      {
+        "text": "mektubu",
+        "lemma": "mektup"
+      },
+      {
+        "text": "okumadan",
+        "lemma": "okumak"
+      },
+      {
+        "text": "evden",
+        "lemma": "ev"
+      },
+      {
+        "text": "çıktım.",
+        "lemma": "çıkmak"
+      }
+    ]
+  },
+  {
+    "id": "w012f822eb6adf627",
+    "target": "gelmek",
+    "tr": "Yeni gelmiş öğrenci öğretmenle konuştu.",
+    "ru": "Только что пришедший ученик поговорил с учителем.",
+    "grammar": "-mIş sıfat-fiili",
+    "note": "gel-miş öğrenci: -miş определяет существительное öğrenci; yeni здесь означает «только что».",
+    "tokens": [
+      {
+        "text": "Yeni",
+        "lemma": "yeni"
+      },
+      {
+        "text": "gelmiş",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "öğrenci",
+        "lemma": "öğrenci"
+      },
+      {
+        "text": "öğretmenle",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "konuştu.",
+        "lemma": "konuşmak"
+      }
+    ]
+  },
+  {
+    "id": "w0b1b118d12b8a2ad",
+    "target": "okumak",
+    "tr": "Bu kitabı okumuş bir arkadaşım var.",
+    "ru": "У меня есть друг, прочитавший эту книгу.",
+    "grammar": "-mIş sıfat-fiili",
+    "note": "kitabı okumuş определяет arkadaşım: завершённое действие характеризует человека.",
+    "tokens": [
+      {
+        "text": "Bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "kitabı",
+        "lemma": "kitap"
+      },
+      {
+        "text": "okumuş",
+        "lemma": "okumak"
+      },
+      {
+        "text": "bir",
+        "lemma": "bir"
+      },
+      {
+        "text": "arkadaşım",
+        "lemma": "arkadaş"
+      },
+      {
+        "text": "var.",
+        "lemma": "var"
+      }
+    ]
+  },
+  {
+    "id": "w0a64ce10853f25cb",
+    "target": "su",
+    "tr": "Akar suyun yanında bir ev var.",
+    "ru": "Рядом с проточной водой есть дом.",
+    "grammar": "sıfat-fiil · -Ar",
+    "note": "ak-ar su — проточная вода; -ar образует определение от akmak.",
+    "tokens": [
+      {
+        "text": "Akar",
+        "lemma": "akmak"
+      },
+      {
+        "text": "suyun",
+        "lemma": "su"
+      },
+      {
+        "text": "yanında",
+        "lemma": "yan"
+      },
+      {
+        "text": "bir",
+        "lemma": "bir"
+      },
+      {
+        "text": "ev",
+        "lemma": "ev"
+      },
+      {
+        "text": "var.",
+        "lemma": "var"
+      }
+    ]
+  },
+  {
+    "id": "we6ce377bac3feb9c",
+    "target": "saat",
+    "tr": "Çalar saat çalınca hemen yıkandım.",
+    "ru": "Когда зазвонил будильник, я сразу помылся.",
+    "grammar": "sıfat-fiil · -Ar · -(y)IncA",
+    "note": "çal-ar saat — будильник, устойчивое определение с -ar; çal-ınca — когда зазвонил.",
+    "tokens": [
+      {
+        "text": "Çalar",
+        "lemma": "çalmak"
+      },
+      {
+        "text": "saat",
+        "lemma": "saat"
+      },
+      {
+        "text": "çalınca",
+        "lemma": "çalmak"
+      },
+      {
+        "text": "hemen",
+        "lemma": "hemen"
+      },
+      {
+        "text": "yıkandım.",
+        "lemma": "yıkanmak"
+      }
+    ]
+  },
+  {
+    "id": "w3150db148569d92b",
+    "target": "unutmak",
+    "tr": "Bu düğün unutulmaz bir gün oldu.",
+    "ru": "Эта свадьба стала незабываемым днём.",
+    "grammar": "sıfat-fiil · -mAz",
+    "note": "unut-ul-maz bir gün: отрицательное причастие пассива определяет существительное gün.",
+    "tokens": [
+      {
+        "text": "Bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "düğün",
+        "lemma": "düğün"
+      },
+      {
+        "text": "unutulmaz",
+        "lemma": "unutmak"
+      },
+      {
+        "text": "bir",
+        "lemma": "bir"
+      },
+      {
+        "text": "gün",
+        "lemma": "gün"
+      },
+      {
+        "text": "oldu.",
+        "lemma": "olmak"
+      }
+    ]
+  },
+  {
+    "id": "w584e77ab52a4ab39",
+    "target": "görmek",
+    "tr": "Bu şehirde görülesi çok yer var.",
+    "ru": "В этом городе много мест, которые стоит увидеть.",
+    "grammar": "sıfat-fiil · -(y)AsI",
+    "note": "gör-ül-esi yer: пассивная форма причастия со значением «достойный того, чтобы увидеть».",
+    "tokens": [
+      {
+        "text": "Bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "şehirde",
+        "lemma": "şehir"
+      },
+      {
+        "text": "görülesi",
+        "lemma": "görmek"
+      },
+      {
+        "text": "çok",
+        "lemma": "çok"
+      },
+      {
+        "text": "yer",
+        "lemma": "yer"
+      },
+      {
+        "text": "var.",
+        "lemma": "var"
+      }
+    ]
+  },
+  {
+    "id": "wb3161cec8351417c",
+    "target": "başarı",
+    "tr": "Öğretmen öğrencinin başarısını görünce sevindi.",
+    "ru": "Учитель обрадовался, увидев успех ученика.",
+    "grammar": "zarf-fiil · -(y)IncA",
+    "note": "gör-ünce: момент действия служит обстоятельством к sevindi; öğrencinin başarısı — притяжательная конструкция.",
+    "tokens": [
+      {
+        "text": "Öğretmen",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "öğrencinin",
+        "lemma": "öğrenci"
+      },
+      {
+        "text": "başarısını",
+        "lemma": "başarı"
+      },
+      {
+        "text": "görünce",
+        "lemma": "görmek"
+      },
+      {
+        "text": "sevindi.",
+        "lemma": "sevinmek"
+      }
+    ]
+  },
+  {
+    "id": "w67d35554c1f60638",
+    "target": "ev",
+    "tr": "Eve geldiğim zaman annem yemek yapıyordu.",
+    "ru": "Когда я пришёл домой, мама готовила еду.",
+    "grammar": "zaman bildiren yapılar · -DIğI zaman",
+    "note": "gel-diğ-im zaman задаёт время; yap-ıyor-du передаёт действие, продолжавшееся в тот момент.",
+    "tokens": [
+      {
+        "text": "Eve",
+        "lemma": "ev"
+      },
+      {
+        "text": "geldiğim",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "zaman",
+        "lemma": "zaman"
+      },
+      {
+        "text": "annem",
+        "lemma": "anne"
+      },
+      {
+        "text": "yemek",
+        "lemma": "yemek"
+      },
+      {
+        "text": "yapıyordu.",
+        "lemma": "yapmak"
+      }
+    ]
+  },
+  {
+    "id": "we3f626c6a329637e",
+    "target": "okul",
+    "tr": "Okula gideceğim sırada telefon çaldı.",
+    "ru": "Когда я собирался идти в школу, зазвонил телефон.",
+    "grammar": "zaman bildiren yapılar · -AcAğI sırada",
+    "note": "gid-eceğ-im sırada: действие было предстоящим в момент звонка.",
+    "tokens": [
+      {
+        "text": "Okula",
+        "lemma": "okul"
+      },
+      {
+        "text": "gideceğim",
+        "lemma": "gitmek"
+      },
+      {
+        "text": "sırada",
+        "lemma": "sıra"
+      },
+      {
+        "text": "telefon",
+        "lemma": "telefon"
+      },
+      {
+        "text": "çaldı.",
+        "lemma": "çalmak"
+      }
+    ]
+  },
+  {
+    "id": "w4ed82ded73bb6d2a",
+    "target": "otobüs",
+    "tr": "Otobüsü beklediğim sırada arkadaşımı gördüm.",
+    "ru": "Пока я ждал автобус, я увидел своего друга.",
+    "grammar": "zaman bildiren yapılar · -DIğI sırada",
+    "note": "bekle-diğ-im sırada: одновременность с ожиданием; otobüsü — объект beklemek в винительном падеже.",
+    "tokens": [
+      {
+        "text": "Otobüsü",
+        "lemma": "otobüs"
+      },
+      {
+        "text": "beklediğim",
+        "lemma": "beklemek"
+      },
+      {
+        "text": "sırada",
+        "lemma": "sıra"
+      },
+      {
+        "text": "arkadaşımı",
+        "lemma": "arkadaş"
+      },
+      {
+        "text": "gördüm.",
+        "lemma": "görmek"
+      }
+    ]
+  },
+  {
+    "id": "wb079099f43e888e3",
+    "target": "durak",
+    "tr": "Otobüs gelene kadar durakta bekledim.",
+    "ru": "Я ждал на остановке, пока не приехал автобус.",
+    "grammar": "zarf-fiil · -(y)AnA kadar",
+    "note": "gel-ene kadar задаёт предел ожидания; отрицание русского «пока не» не переносится в турецкую форму.",
+    "tokens": [
+      {
+        "text": "Otobüs",
+        "lemma": "otobüs"
+      },
+      {
+        "text": "gelene",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "kadar",
+        "lemma": "kadar"
+      },
+      {
+        "text": "durakta",
+        "lemma": "durak"
+      },
+      {
+        "text": "bekledim.",
+        "lemma": "beklemek"
+      }
+    ]
+  },
+  {
+    "id": "wb7367edaa7bb6757",
+    "target": "telefon",
+    "tr": "Telefon çalar çalmaz öğretmen konuşmayı bıraktı.",
+    "ru": "Как только зазвонил телефон, учитель перестал говорить.",
+    "grammar": "zarf-fiil · -Ar … -mAz",
+    "note": "çalar çalmaz — немедленная последовательность; konuşmayı bırakmak — прекратить говорить.",
+    "tokens": [
+      {
+        "text": "Telefon",
+        "lemma": "telefon"
+      },
+      {
+        "text": "çalar",
+        "lemma": "çalmak"
+      },
+      {
+        "text": "çalmaz",
+        "lemma": "çalmak"
+      },
+      {
+        "text": "öğretmen",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "konuşmayı",
+        "lemma": "konuşmak"
+      },
+      {
+        "text": "bıraktı.",
+        "lemma": "bırakmak"
+      }
+    ]
+  },
+  {
+    "id": "w1479eab3cdf93ed5",
+    "target": "ekmek",
+    "tr": "Ekmek almaksızın eve döndüm.",
+    "ru": "Я вернулся домой, не купив хлеба.",
+    "grammar": "zarf-fiil · -mAksIzIn",
+    "note": "al-maksızın — без совершения действия; в этом контексте almak означает «купить».",
+    "tokens": [
+      {
+        "text": "Ekmek",
+        "lemma": "ekmek"
+      },
+      {
+        "text": "almaksızın",
+        "lemma": "almak"
+      },
+      {
+        "text": "eve",
+        "lemma": "ev"
+      },
+      {
+        "text": "döndüm.",
+        "lemma": "dönmek"
+      }
+    ]
+  },
+  {
+    "id": "wf302a6a44a278694",
+    "target": "tuz",
+    "tr": "Çorbayı pişirirken tuz koymayı unuttum.",
+    "ru": "Готовя суп, я забыл положить соль.",
+    "grammar": "zarf-fiil · -(I)rken",
+    "note": "pişir-ir-ken: действие, на фоне которого произошло другое; koymayı — отглагольное имя в винительном падеже.",
+    "tokens": [
+      {
+        "text": "Çorbayı",
+        "lemma": "çorba"
+      },
+      {
+        "text": "pişirirken",
+        "lemma": "pişirmek"
+      },
+      {
+        "text": "tuz",
+        "lemma": "tuz"
+      },
+      {
+        "text": "koymayı",
+        "lemma": "koymak"
+      },
+      {
+        "text": "unuttum.",
+        "lemma": "unutmak"
+      }
+    ]
+  },
+  {
+    "id": "w18bd695d69285d13",
+    "target": "misafir",
+    "tr": "Misafirler gelince sofra hazırlandı.",
+    "ru": "Когда пришли гости, накрыли на стол.",
+    "grammar": "zarf-fiil · -(y)IncA · edilgen çatı",
+    "note": "gel-ince — когда пришли; sofra hazırla-n-dı — пассив, не возвратное действие стола.",
+    "tokens": [
+      {
+        "text": "Misafirler",
+        "lemma": "misafir"
+      },
+      {
+        "text": "gelince",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "sofra",
+        "lemma": "sofra"
+      },
+      {
+        "text": "hazırlandı.",
+        "lemma": "hazırlamak"
+      }
+    ]
+  },
+  {
+    "id": "w58ef2ce515c56853",
+    "target": "düğün",
+    "tr": "Düğün boyunca herkes dans etti.",
+    "ru": "На протяжении всей свадьбы все танцевали.",
+    "grammar": "zaman bildiren yapılar · boyunca",
+    "note": "düğün boyunca обозначает весь временной промежуток события.",
+    "tokens": [
+      {
+        "text": "Düğün",
+        "lemma": "düğün"
+      },
+      {
+        "text": "boyunca",
+        "lemma": "boyunca"
+      },
+      {
+        "text": "herkes",
+        "lemma": "herkes"
+      },
+      {
+        "text": "dans",
+        "lemma": "dans"
+      },
+      {
+        "text": "etti.",
+        "lemma": "etmek"
+      }
+    ]
+  },
+  {
+    "id": "w1c64e8363defea1e",
+    "target": "sofra",
+    "tr": "Sofra hazırlanıncaya kadar çocuklar bekledi.",
+    "ru": "Дети ждали, пока не накрыли на стол.",
+    "grammar": "zarf-fiil · -(y)IncAyA kadar · edilgen çatı",
+    "note": "hazırla-n-ıncaya kadar: пассивная форма с временным пределом.",
+    "tokens": [
+      {
+        "text": "Sofra",
+        "lemma": "sofra"
+      },
+      {
+        "text": "hazırlanıncaya",
+        "lemma": "hazırlamak"
+      },
+      {
+        "text": "kadar",
+        "lemma": "kadar"
+      },
+      {
+        "text": "çocuklar",
+        "lemma": "çocuk"
+      },
+      {
+        "text": "bekledi.",
+        "lemma": "beklemek"
+      }
+    ]
+  },
+  {
+    "id": "w0a2d6055fc4d4e65",
+    "target": "çalışmak",
+    "tr": "Çalıştığım sürece yeni şeyler öğreniyorum.",
+    "ru": "Пока я работаю, я узнаю новое.",
+    "grammar": "zaman bildiren yapılar · -DIğI sürece",
+    "note": "çalış-tığ-ım sürece: действие продолжается в течение периода другого действия.",
+    "tokens": [
+      {
+        "text": "Çalıştığım",
+        "lemma": "çalışmak"
+      },
+      {
+        "text": "sürece",
+        "lemma": "sürece"
+      },
+      {
+        "text": "yeni",
+        "lemma": "yeni"
+      },
+      {
+        "text": "şeyler",
+        "lemma": "şey"
+      },
+      {
+        "text": "öğreniyorum.",
+        "lemma": "öğrenmek"
+      }
+    ]
+  },
+  {
+    "id": "w7460b847ed6b7e4d",
+    "target": "öğrenmek",
+    "tr": "Yeni kelimeler öğrendikçe daha iyi konuşuyorum.",
+    "ru": "По мере того как я учу новые слова, я говорю лучше.",
+    "grammar": "zarf-fiil · -DIkçA",
+    "note": "öğren-dikçe передаёт постепенное изменение вместе с развитием другого действия.",
+    "tokens": [
+      {
+        "text": "Yeni",
+        "lemma": "yeni"
+      },
+      {
+        "text": "kelimeler",
+        "lemma": "kelime"
+      },
+      {
+        "text": "öğrendikçe",
+        "lemma": "öğrenmek"
+      },
+      {
+        "text": "daha",
+        "lemma": "daha"
+      },
+      {
+        "text": "iyi",
+        "lemma": "iyi"
+      },
+      {
+        "text": "konuşuyorum.",
+        "lemma": "konuşmak"
+      }
+    ]
+  },
+  {
+    "id": "w6350a7818fae6815",
+    "target": "anlamak",
+    "tr": "Öğretmen anlattıkça daha iyi anladım.",
+    "ru": "По мере объяснений учителя я понимал всё лучше.",
+    "grammar": "zarf-fiil · -DIkçA",
+    "note": "anlat-tıkça — по мере того как объяснял; более естественный русский перевод не копирует структуру дословно.",
+    "tokens": [
+      {
+        "text": "Öğretmen",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "anlattıkça",
+        "lemma": "anlatmak"
+      },
+      {
+        "text": "daha",
+        "lemma": "daha"
+      },
+      {
+        "text": "iyi",
+        "lemma": "iyi"
+      },
+      {
+        "text": "anladım.",
+        "lemma": "anlamak"
+      }
+    ]
+  },
+  {
+    "id": "wbedfa621a3de48a3",
+    "target": "beklemek",
+    "tr": "Arkadaşım gelinceye kadar bekleyeceğim.",
+    "ru": "Я буду ждать, пока не придёт мой друг.",
+    "grammar": "zarf-fiil · -(y)IncAyA kadar",
+    "note": "gel-inceye kadar: временной предел будущего ожидания.",
+    "tokens": [
+      {
+        "text": "Arkadaşım",
+        "lemma": "arkadaş"
+      },
+      {
+        "text": "gelinceye",
+        "lemma": "gelmek"
+      },
+      {
+        "text": "kadar",
+        "lemma": "kadar"
+      },
+      {
+        "text": "bekleyeceğim.",
+        "lemma": "beklemek"
+      }
+    ]
+  },
+  {
+    "id": "we5fa011af77bf7c2",
+    "target": "konuşmak",
+    "tr": "Öğretmen konuşmaksızın sınıftan çıktı.",
+    "ru": "Учитель вышел из класса, ничего не сказав.",
+    "grammar": "zarf-fiil · -mAksIzIn",
+    "note": "konuş-maksızın — не говоря; форма не требует дополнительного отрицания.",
+    "tokens": [
+      {
+        "text": "Öğretmen",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "konuşmaksızın",
+        "lemma": "konuşmak"
+      },
+      {
+        "text": "sınıftan",
+        "lemma": "sınıf"
+      },
+      {
+        "text": "çıktı.",
+        "lemma": "çıkmak"
+      }
+    ]
+  },
+  {
+    "id": "wc8950755a118d402",
+    "target": "zaman",
+    "tr": "Zaman geçtikçe bu şehri daha çok sevdim.",
+    "ru": "Со временем я всё больше полюбил этот город.",
+    "grammar": "zarf-fiil · -DIkçA",
+    "note": "zaman geçtikçe — по мере течения времени; şehri — винительный падеж с выпадением гласной.",
+    "tokens": [
+      {
+        "text": "Zaman",
+        "lemma": "zaman"
+      },
+      {
+        "text": "geçtikçe",
+        "lemma": "geçmek"
+      },
+      {
+        "text": "bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "şehri",
+        "lemma": "şehir"
+      },
+      {
+        "text": "daha",
+        "lemma": "daha"
+      },
+      {
+        "text": "çok",
+        "lemma": "çok"
+      },
+      {
+        "text": "sevdim.",
+        "lemma": "sevmek"
+      }
+    ]
+  },
+  {
+    "id": "wc1fc8fefe11eab14",
+    "target": "gün",
+    "tr": "Gün boyunca çalıştıktan sonra dinlendim.",
+    "ru": "Проработав весь день, я отдохнул.",
+    "grammar": "zaman bildiren yapılar · boyunca · -DIktAn sonra",
+    "note": "gün boyunca — весь день; çalış-tıktan sonra — после работы.",
+    "tokens": [
+      {
+        "text": "Gün",
+        "lemma": "gün"
+      },
+      {
+        "text": "boyunca",
+        "lemma": "boyunca"
+      },
+      {
+        "text": "çalıştıktan",
+        "lemma": "çalışmak"
+      },
+      {
+        "text": "sonra",
+        "lemma": "sonra"
+      },
+      {
+        "text": "dinlendim.",
+        "lemma": "dinlenmek"
+      }
+    ]
+  },
+  {
+    "id": "wc2b0ea29900cac0b",
+    "target": "hayat",
+    "tr": "Hayatım boyunca bu günü unutmayacağım.",
+    "ru": "Я не забуду этот день на протяжении всей своей жизни.",
+    "grammar": "zaman bildiren yapılar · boyunca",
+    "note": "hayat-ım boyunca — в течение всей моей жизни; unut-ma-yacağ-ım — отрицательное будущее.",
+    "tokens": [
+      {
+        "text": "Hayatım",
+        "lemma": "hayat"
+      },
+      {
+        "text": "boyunca",
+        "lemma": "boyunca"
+      },
+      {
+        "text": "bu",
+        "lemma": "bu"
+      },
+      {
+        "text": "günü",
+        "lemma": "gün"
+      },
+      {
+        "text": "unutmayacağım.",
+        "lemma": "unutmak"
+      }
+    ]
+  },
+  {
+    "id": "wb39e4cb706f09f73",
+    "target": "izin",
+    "tr": "İzin süresince ailemle evde kaldım.",
+    "ru": "Во время отпуска я оставался дома со своей семьёй.",
+    "grammar": "zaman bildiren yapılar · süresince",
+    "note": "izin süresince задаёт продолжительность; izin в этом контексте — отпуск.",
+    "tokens": [
+      {
+        "text": "İzin",
+        "lemma": "izin"
+      },
+      {
+        "text": "süresince",
+        "lemma": "süresince"
+      },
+      {
+        "text": "ailemle",
+        "lemma": "aile"
+      },
+      {
+        "text": "evde",
+        "lemma": "ev"
+      },
+      {
+        "text": "kaldım.",
+        "lemma": "kalmak"
+      }
+    ]
+  },
+  {
+    "id": "w5bef9a0cd1412dc4",
+    "target": "karar",
+    "tr": "Karar vermeden önce öğretmenimle konuştum.",
+    "ru": "Прежде чем принять решение, я поговорил со своим учителем.",
+    "grammar": "zarf-fiil · -mAdAn önce",
+    "note": "karar vermek — принять решение; ver-meden önce — до совершения действия.",
+    "tokens": [
+      {
+        "text": "Karar",
+        "lemma": "karar"
+      },
+      {
+        "text": "vermeden",
+        "lemma": "vermek"
+      },
+      {
+        "text": "önce",
+        "lemma": "önce"
+      },
+      {
+        "text": "öğretmenimle",
+        "lemma": "öğretmen"
+      },
+      {
+        "text": "konuştum.",
+        "lemma": "konuşmak"
+      }
+    ]
+  }
+]
